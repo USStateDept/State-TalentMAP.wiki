@@ -18,7 +18,7 @@ Other requirements can be added to this list, such as static analysis status.
 
 #### Front End
 
-Frontend code will be tested using a Javascript framework relevant to the frontend framework used for the web application, as well as [pa11y](https://github.com/pa11y/pa11y), an automated accessibility testing tool. Tests will be automatically run upon every commit using the selected continuous integration platform. Pull requests will be merged if:
+Frontend code will be tested using a Javascript test runner relevant to the frontend framework used for the web application, as well as [pa11y](https://github.com/pa11y/pa11y), an automated accessibility testing tool. Tests will be automatically run upon every commit using the selected continuous integration platform. Pull requests will be merged if:
 
 * All tests pass as reported by the CI platform
 * The test coverage percentage of source code is at *minimum* 90%
