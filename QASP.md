@@ -18,7 +18,25 @@ Other requirements can be added to this list, such as static analysis status.
 
 #### Front End
 
-TBD
+Frontend code will be tested using a Javascript framework relevant to the frontend framework used for the web application, as well as [pa11y](https://github.com/pa11y/pa11y), an automated accessibility testing tool. Tests will be automatically run upon every commit using the selected continuous integration platform. Pull requests will be merged if:
+
+* All tests pass as reported by the CI platform
+* The test coverage percentage of source code is at *minimum* 90%
+* Code has been reviewed by a team member (aka "vendor code review")
+
+Static code analysis will be tested during local development by developers using the [Airbnb Javascript Style Guide](https://github.com/airbnb/javascript).
+
+Cross-browser compatibility testing will be performed based on client device requirements, including browser type, browser version and operating system.
+
+### Accessible
+
+**Standard(s)**: Client-side rendering must conform with section 508 standards.
+
+**AQL**: 0 errors reported for 508 Standards using an automated scanner and 0 errors reported in manual testing.
+
+**Method of Surveillance**: <http://squizlabs.github.io/HTML_CodeSniffer/> or <https://github.com/pa11y/pa11y>
+
+In order to maintain a section 508 accessible web application, our team will use multiple tools and procedures. These include complying with [WCAG 2.0 A & AA](https://www.w3.org/WAI/intro/wcag) standards by performing automated and manual testing using [pa11y](https://github.com/pa11y/pa11y) and [WAVE](http://wave.webaim.org/about) and resolving all errors that these tools report. Additionally, accessibility will considered during the production of mockups to ensure compliant color contrast, and consistency with any relevant Department of State style guides.
 
 ### Deployed
 
