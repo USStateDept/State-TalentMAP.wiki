@@ -42,3 +42,13 @@ Production deployment will be supported by a single command script which will st
 **Method of Surveillance**: Combination of manual review and automatic testing
 
 To facilitate adequate and useful documentation, the creation of documentation shall be included in the estimation of backlog stories. A story does not meet the "definition of done" unless all new functionality has appropriate documentation where applicable and the source code has appropriate in-line documentation as determined by vendor code review. By incorporating documentation firmly into the development and agile process, we will ensure high quality and useful documentation is maintained throughout development.
+
+### Secure
+
+**Standard(s)**: Code must be free of medium- and high-level static and dynamic security vulnerabilities.
+
+**AQL**: Clean tests from a static testing SaaS, such as Gemnasium, and from OWASP ZAP, and/or documentation explaining any false positives.
+
+**Method of Surveillance**: Combination of manual review and automated testing following the guidelines in the [18F Before You Ship](https://before-you-ship.18f.gov/) guide.
+
+Throughout the development lifecycle, both static and dynamic security scans will be incorporated into the CI/CD pipeline to certify that each deployment is secure. To help ensure vulnerabilities are addressed in a timely manner, each development-related story will not meet the "definition of done" unless it is free of medium and high vulnerabilities. Therefore making any deployment that introduces new medium or high vulnerabilities into the solution, to be considered not complete. Before the end of each sprint and for any potential false positives, a manual review of the code will take place to certify the results of the scans and catch anything that may have been missed.
