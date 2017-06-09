@@ -1,8 +1,8 @@
 ## Github Branches
 
 * `master` - Represents the current "production" code. This code has been reviewed, demoed to pertinent parties, and accepted.
-* `staging` - Represents the latest sprint's code. This branch is deployed automatically to an testing environment to facilitate sprint demos and testing. This branch is promoted into `master` once it has been accepted.
-* `dev` - Represents the latest development code. This branch is deployed automatically to an testing environment to facilitate testing of integrated features during development. This branch is promoted into `staging` and tagged for the sprint at the end of the sprint, prior to demos
+* `staging` - Represents the latest sprint's code. This branch is deployed automatically to a testing environment to facilitate sprint demos and testing. This branch is promoted into `master` once it has been accepted.
+* `dev` - Represents the latest development code. This branch is deployed automatically to a testing environment to facilitate testing of integrated features during development. This branch is promoted into `staging` and tagged for the sprint at the end of the sprint, prior to demos.
 
 All new features should be stored in a feature branch with `dev` as the base. Pull requests into `dev` must meet acceptance requirements (acceptable code coverage, documentation, etc.) as well as referencing the specific Github issues the pull request resolves.
 
