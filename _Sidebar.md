@@ -1,3 +1,3 @@
-[[Development]]
-* [[Development_Flow]]
+Development
+* [[Development Flow|Development_Flow]]
 * [[QASP]]
