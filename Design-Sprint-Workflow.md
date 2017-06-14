@@ -1,16 +1,16 @@
 **Design Strategy -> Sprint Cycle**  
-The Design Sprint Workflow showcases the different steps the team will go through in the sprints. This incorporates user research and design methods to accomplish the goal.
+The Design Sprint Workflow showcases the different steps the team will go through in the sprints. This incorporates user research and design methods to accomplish the goal. These percentages/hours are not hard rules, but general guidelines so the team can be purposeful when some sprints balance out differently. 
 
 2 week sprints (70/(140))
 
 * Planning (1-3 hours)  
 
-* Research (50%) 1-3 hours  
+* Research (50%) Days 1 - 3  
 
-* Modeling/Documenting 3-5 Days  
+* Modeling/Documenting Days 3 - 5
 
-* Design (lo/mid/high) (50%) 6-8 Days  
+* Design (lo/mid/high) (50%) Days 6 - 8 
 
-* Team Review (1-2 days)
+* Team Review Days 9-10
 
 ->Then goes to: Demo
