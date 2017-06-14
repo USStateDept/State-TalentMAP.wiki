@@ -7,3 +7,4 @@ Design
 * [[Research Strategy|Research-Strategy]]
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
 * [[Design Principles|Design-Principles---DRAFT]]
+* [[Bidder User Research|Bidder-User-Research]]
