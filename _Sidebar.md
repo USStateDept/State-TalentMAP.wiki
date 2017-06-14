@@ -1,3 +1,9 @@
 Development
 * [[Development Flow|Development_Flow]]
 * [[QASP]]
+
+Design
+* [[User Profiles|User-Profiles]]
+* [[Research Strategy|Research-Strategy]]
+* [[Design Sprint Workflow|Design-Sprint-Workflow]]
+* [[Design Principles|Design-Principles---DRAFT]]
