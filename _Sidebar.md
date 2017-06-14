@@ -1,4 +1,4 @@
-[[Sprint Reviews]]
+[[Sprint Retros]]
 
 Development
 * [[Development Flow|Development_Flow]]
