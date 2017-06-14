@@ -1,4 +1,4 @@
-This page is meant to help define the workflow process the core team uses. Check out our [ZenHub Board](https://github.com/18F/web-design-standards/graphs/contributors#boards?notFullScreen=false&repos=35968578,37684909,64315743) to see our current workflow status and what we are currently working on across all 3 repos. 
+This page is meant to help define the workflow process the core team uses. Check out our [ZenHub Board](https://github.com/18F/State-TalentMAP#boards?repos=91723512) to see our current workflow status and what we are currently working on across all 3 repos. 
 
 For more information about our labeling system, head on over to our [label glossary](https://github.com/18F/web-design-standards/wiki/Label-glossary).
 
