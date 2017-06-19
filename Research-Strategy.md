@@ -31,8 +31,6 @@ The table below outlines activities we will be conducting to get a deeper unders
     <tr>
       <th scope="col" align="left">User</th>
       <th scope="col" align="left">IA/Flow</th>
-      <th scope="col" align="left">UI</th>
-      <th scope="col" align="left">Branding</th>
     </tr>
   </thead>
   <tbody>
@@ -45,7 +43,7 @@ The table below outlines activities we will be conducting to get a deeper unders
       </td>
     </tr>
     <tr>
-      <th scope="row" align="left">Help & Support</th>
+      <th scope="row" align="left">Help & Support Data</th>
       <td>
         <ul>
           <li>Specification Writing</li>
@@ -60,3 +58,35 @@ The table below outlines activities we will be conducting to get a deeper unders
     </tr>
 </tbody>
 </table>
+<table>
+  <thead>
+    <tr>
+      <th scope="col" align="left">UI</th>
+      <th scope="col" align="left">Branding</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row" align="left">Screen Flow</th>
+      <td>
+        <ul>
+          <li>Style Tiles/Moodboarding - how the branding applies to the UI achieve more focused feedback</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">First Click Analysis- Tracking priorities</th>
+      <td>
+        <ul>
+          <li>Attribute surveying - Testing the work thats being created and get a quick workshop. Have VALID attributes</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Usability Testing</th>
+      <td>
+      </td>
+    </tr>
+</tbody>
+</table>
+
