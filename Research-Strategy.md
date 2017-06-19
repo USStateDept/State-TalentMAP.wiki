@@ -53,7 +53,9 @@ The table below outlines activities we will be conducting to get a deeper unders
     <tr>
       <th scope="row" align="left">Interviews</th>
       <td>
-        <li>Treejack Testing</li>
+         <ul>
+          <li>Treejack Testing - Opportunity to test the information</li>
+        </ul>
       </td>
     </tr>
 </tbody>
