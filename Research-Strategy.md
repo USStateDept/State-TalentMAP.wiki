@@ -1,6 +1,6 @@
 The Research Strategy is a process driven approach that will help the team better understand the users. This strategy is an iterative approach which will always be flexible throughout the life cycle of the project.
 
-****INDEX****  
+## Index
 
 ****Discovery****- Story gathering, needs/goals/principles  
   
@@ -10,10 +10,7 @@ The Research Strategy is a process driven approach that will help the team bette
 
 ****Validate****- Iterate through flows and main components    
 
------------
-
-
-****User Groups/Personas****  
+## User Groups/Personas
 
 ****User Group 1:**** Bidders | Levels: Entry, Mid-Level, Senior-Level
  
@@ -25,3 +22,41 @@ The Research Strategy is a process driven approach that will help the team bette
  
 
 
+
+## User Research and Design Activities
+The table below outlines activities we will be conducting to get a deeper understanding of the users and the designs:
+
+<table>
+  <thead>
+    <tr>
+      <th scope="col" align="left">User</th>
+      <th scope="col" align="left">IA/Flow</th>
+      <th scope="col" align="left">UI</th>
+      <th scope="col" align="left">Branding</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row" align="left">Training Materials</th>
+      <td>
+        <ul>
+          <li>Screen Flow</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Help & Support</th>
+      <td>
+        <ul>
+          <li>Specification Writing</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Interviews</th>
+      <td>
+        <li>Treejack Testing</li>
+      </td>
+    </tr>
+</tbody>
+</table>
