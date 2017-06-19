@@ -6,4 +6,3 @@ The Bidder User group are the individuals who are going through the extensive bi
 - The team asked questions, discovered possible pain points and started to solve the problem.
 - We started off by creating Proto-Personas **>** Discovered possible roadblocks **>** Asked questions about the bidder experience **>** Then provided possible improvements in the process.
  
-![](https://www.dropbox.com/s/3k89c2coo53gsos/DeepDive_1.jpg?dl=0)
