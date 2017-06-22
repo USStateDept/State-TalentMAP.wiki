@@ -1,13 +1,13 @@
 A glossary of the labels used on the TalentMAP project to help you get a better understanding on what they mean and how we use them.
 
 ## Skill:
-* Accessibility
-* Content
-* DevOps
-* Front end dev
-* Back end dev
-* User Experience
-* Visual Design
+* **Accessibility**
+* **Content**
+* **DevOps**
+* **Front end dev**
+* **Back end dev**
+* **User Experience**
+* **Visual Design**
 
 ## Work Status
 * **Idea:** New idea or request that come from the team which the product owner will need to review. Once reviewed, it will be changed over to ungroomed or closed out if the idea doesn't have merit.
