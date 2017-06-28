@@ -2,3 +2,14 @@ To get a deeper understanding of our users we have identified three core user gr
 
 ## Bidders
 This user group is the main users that would be utilizing the application. These users will range from different sub-groups which give the team a deeper understanding of all levels of the bidder.
+
+Entry-Level  
+Mid-Level  
+Senior-Level  
+Single  
+Single with Children  
+Single with Self-Identified Disability  
+Tandem  
+Tandem with Children  
+Married  
+Married with Children
