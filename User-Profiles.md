@@ -1,2 +1,4 @@
 To get a deeper understanding of our users we have identified three core user groups that would help us learn, understand and discovery stories, frustrations, and high-points along the duration of the project. 
 
+## Bidders
+This user group is the main users that would be utilizing the application. These users will range from different sub-groups which give the team a deeper understanding of all levels of the bidder.
