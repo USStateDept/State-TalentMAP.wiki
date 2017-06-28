@@ -15,3 +15,11 @@ On June 27th, the TalentMAP team met to perform a retrospective of the sprint. T
 * Github wiki used to showcase sprint accomplishments and output of tasks - 6
 
 ## What if...
+* Sprint 2 splits UI/UX responsibilities - 12
+* Frontend design team work together as prototype is built - 12
+* DoS internal information / systems integration documentation - 9
+  * DoS POC/SME for data / processes
+* Collaboration rooms - 8
+* CD / Docker for running API and Frontend together - 6
+* Didn't have onerous internal tech controls - 3
+* Shared calendars!
