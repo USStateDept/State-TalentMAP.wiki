@@ -10,4 +10,4 @@ Sprint Retros
 
 [[Sprint 0 - June 14, 2017|Sprint-0---June-14,-2017]]
 
-[[Sprint 1 - June 27, 2017|Sprint-1-June-27,-2017]]
+[[Sprint 1 - June 28, 2017|Sprint-1-June-28,-2017]]
