@@ -19,7 +19,6 @@ On June 27th, the TalentMAP team met to perform a retrospective of the sprint. T
 * Frontend design team work together as prototype is built - 12
 * DoS internal information / systems integration documentation - 9
   * DoS POC/SME for data / processes
-* Collaboration rooms - 8
+* Collaboration rooms / Shared calendar - 8
 * CD / Docker for running API and Frontend together - 6
 * Didn't have onerous internal tech controls - 3
-* Shared calendars!
