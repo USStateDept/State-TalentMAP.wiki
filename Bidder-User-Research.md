@@ -12,7 +12,7 @@ The Design team has conducts user interviews with a wide range of Bidders that s
 
 Married – **3**  
 Tandems & Tandem’s w/ children – **11**  
-Single w/ children, Single –**8**  
+Single w/ children, Single – **8**  
 Single w/ Self-Identified Disability – **2**  
 Individual with Pro-Bid insight – **1**  
 Entry Level Bidders – **1**
