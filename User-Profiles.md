@@ -13,3 +13,10 @@ Tandem
 Tandem with Children  
 Married  
 Married with Children
+
+## Career Development Officers (CDO)
+This user group is current Foreign Service Officers with responsibilities to assist Bidders on their path in their careers. 
+
+Entry-Level Career Development Officers  
+Mid-Level Career Development Officers  
+Senior-Level Career Development Officers
