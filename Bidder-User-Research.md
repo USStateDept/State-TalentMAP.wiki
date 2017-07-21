@@ -18,6 +18,13 @@ Individual with Pro-Bid insight – **1**
 Entry Level Bidders – **1**
 
 ## Synthesis
+**How?**  
+**Compile the Data**  
+We extracted all the data from the interviews. Every answer from the users is a piece of data which we needed to take an account for. 
+
+**Data Points: 1025**
+
+
 <table>
   <tr>
     <th>Title 1</th>
