@@ -16,7 +16,52 @@ Single w/ children, Single – **9**
 Single w/ Self-Identified Disability – **2**  
 Individual with Pro-Bid insight – **1**  
 Entry Level Bidders – **1**
-  
+
+## Synthesis
+<table>
+  <tr>
+    <th>Title 1</th>
+    <th>Title 2</th>
+    <th>Title 3</th>
+     <th>Title 4</th>
+  </tr>
+  <tr>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+     <td>GLorem Ipsum</td>
+  </tr>
+  <tr>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+  </tr>
+  <tr>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+  </tr>
+  <tr>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+  </tr>
+  <tr>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+  </tr>
+  <tr>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+    <td>Lorem Ipsum</td>
+  </tr>
+</table>
 
 
  
