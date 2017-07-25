@@ -18,6 +18,5 @@ Individual with Pro-Bid insight – **1**
 Entry Level Bidders – **1**
 
 # Synthesis
-[Download Bidder Synthesis Presentation](c3c55025be6eeb9a8729885b88d2272b2df8edf8)
-
+[Download Bidder Synthesis](presentations/Sprint2Review_TalentMap_71017_BidderUserResearch_v1 (1))
  
