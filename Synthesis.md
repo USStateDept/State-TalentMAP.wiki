@@ -1,0 +1,1 @@
+[Download Bidder Synthesis](presentations/Sprint2Review_TalentMap_71017_BidderUserResearch_v1(1).pptx)
