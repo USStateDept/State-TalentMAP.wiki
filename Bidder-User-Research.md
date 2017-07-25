@@ -18,57 +18,7 @@ Individual with Pro-Bid insight – **1**
 Entry Level Bidders – **1**
 
 # Synthesis
-## How?  
-**Compiling the Data**  
-We extracted all the data from the interviews. Every answer from the users is a piece of data which we needed to take an account for. 
-
-**Data Points: 1025**
-
-
-<table>
-  <tr>
-    <th>Title 1</th>
-    <th>Title 2</th>
-    <th>Title 3</th>
-     <th>Title 4</th>
-  </tr>
-  <tr>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-     <td>GLorem Ipsum</td>
-  </tr>
-  <tr>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-  </tr>
-  <tr>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-  </tr>
-  <tr>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-  </tr>
-  <tr>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-  </tr>
-  <tr>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-    <td>Lorem Ipsum</td>
-  </tr>
-</table>
+Download Bidder Synthesis Presentation
 
 
  
