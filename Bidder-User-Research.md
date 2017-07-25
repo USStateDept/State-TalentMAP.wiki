@@ -18,7 +18,6 @@ Individual with Pro-Bid insight – **1**
 Entry Level Bidders – **1**
 
 # Synthesis
-Download Bidder Synthesis Presentation
-
+[Download Bidder Synthesis Presentation](c3c55025be6eeb9a8729885b88d2272b2df8edf8)
 
  
