@@ -45,7 +45,7 @@ Bidders felt that transparency is an issue within the Department of State. Users
     <th>Want to Know</th>
   </tr>
   <tr>
-    <td>Alfreds Futterkiste</td>
+    <td>"The bidding process is about WHO YOU KNOW"</td>
     <td>Maria Anders</td>
     <td>Germany</td>
   </tr>
