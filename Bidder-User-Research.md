@@ -19,18 +19,30 @@ Individual with Pro-Bid insight – **1**
 
 # Synthesis  
 This process provided an opportunity to extract all the interview data from the 25 Bidders. The team utilized methodologies such as affinity mapping, identifying themes, and developing insights from the interview data.  
-## How?  
+ 
 **Data Points: 1025**  
 **Themes: 11**  
-**Sub-Themes: 22**
+**Sub-Themes: 22**  
+
+One of the most critical aspects of any project is the vision and principles. The interviews provided us insight on user behaviors and stories that would help understand their needs and wants. However, Bidders did voice several other concerns. These concerns were categorized into the following themes:  
+* Transparency  
+* Bidders Needs  
+* Bidding Strategy  
+* Bidding Concerns  
+* Career Fulfillment  
+
+### Objective 1: Transparency  
+**Sub-Themes**  
+Bidders felt that transparency is an issue within the Department of State. Users are wanting to know the Bureau’s and State side inconsistencies during the bidding process. Allowing transparency during the process will allow bidders an ease of mind.
+
 
 
   
 <table>
   <tr>
-    <th>Company</th>
-    <th>Contact</th>
-    <th>Country</th>
+    <th>Networking</th>
+    <th>Trust</th>
+    <th>Want to Know</th>
   </tr>
   <tr>
     <td>Alfreds Futterkiste</td>
