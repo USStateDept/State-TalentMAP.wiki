@@ -10,12 +10,12 @@ The Bidder User group are the individuals who are going through the extensive bi
 
 The Design team has conducted user interviews with a wide range of Bidders that span through different subgroups. With some scheduling challenges, the team was still able to gather viable rich data to understand the bidder user groups mindset. In total, the design team has conducted **25 user interviews.**
 
-Married – **4**  
-Tandems & Tandem’s w/ children – **10**  
+Married – **3**  
+Tandems & Tandem’s w/ children – **11**   
 Single w/ children, Single – **9**  
-Single w/ Self-Identified Disability – **2**  
+Single w/ Self-Identified Disability – **1**  
 Individual with Pro-Bid insight – **1**  
-Entry Level Bidders – **1**
+
 
 # Synthesis  
 This process provided an opportunity to extract all the interview data from the 25 Bidders. The team utilized methodologies such as affinity mapping, identifying themes, and developing insights from the interview data.
