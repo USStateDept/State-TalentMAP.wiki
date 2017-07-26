@@ -50,29 +50,19 @@ Bidders felt that transparency is an issue within the Department of State. Users
     <td>Germany</td>
   </tr>
   <tr>
-    <td>Centro comercial Moctezuma</td>
+    <td>"Taking action and word of mouth from other people is important"</td>
     <td>Francisco Chang</td>
     <td>Mexico</td>
   </tr>
   <tr>
-    <td>Ernst Handel</td>
+    <td>"I've built a relationship with two of them in which they have helped me throughout my career"</td>
     <td>Roland Mendel</td>
     <td>Austria</td>
   </tr>
   <tr>
-    <td>Island Trading</td>
+    <td>"All of us FSO's have a aggressive personalities"</td>
     <td>Helen Bennett</td>
     <td>UK</td>
-  </tr>
-  <tr>
-    <td>Laughing Bacchus Winecellars</td>
-    <td>Yoshi Tannamuri</td>
-    <td>Canada</td>
-  </tr>
-  <tr>
-    <td>Magazzini Alimentari Riuniti</td>
-    <td>Giovanni Rovelli</td>
-    <td>Italy</td>
   </tr>
 </table>
 
