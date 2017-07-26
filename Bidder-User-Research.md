@@ -20,7 +20,9 @@ Individual with Pro-Bid insight – **1**
 # Synthesis  
 This process provided an opportunity to extract all the interview data from the 25 Bidders. The team utilized methodologies such as affinity mapping, identifying themes, and developing insights from the interview data.  
 ## How?  
-**Data Points: 1025**
+**Data Points: 1025**  
+**Themes: 11**  
+**Sub-Themes: 22**
 
 
   
