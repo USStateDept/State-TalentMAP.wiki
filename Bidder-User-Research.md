@@ -46,23 +46,23 @@ Bidders felt that transparency is an issue within the Department of State. Users
   </tr>
   <tr>
     <td>"The bidding process is about WHO YOU KNOW"</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
+    <td>"The bidding process is not transparent"</td>
+    <td>"The bureau is very secretive"</td>
   </tr>
   <tr>
     <td>"Taking action and word of mouth from other people is important"</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
+    <td>"There should be transparency, clarity and  fairness in assignments"</td>
+    <td>"A lot of unspoken rules"</td>
   </tr>
   <tr>
     <td>"I've built a relationship with two of them in which they have helped me throughout my career"</td>
-    <td>Roland Mendel</td>
-    <td>Austria</td>
+    <td>"I need to know who else is bidding on the position. We need more transparency in the process to relieve stress"</td>
+    <td>"You don't know what the bureaus will do after the bid is submitted"</td>
   </tr>
   <tr>
     <td>"All of us FSO's have a aggressive personalities"</td>
-    <td>Helen Bennett</td>
-    <td>UK</td>
+    <td>"Have spousal number transparent"</td>
+    <td>"I want to see the process more open to Tandems"</td>
   </tr>
 </table>
 
