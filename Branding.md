@@ -1,0 +1,1 @@
+We will be collaborating with Department of State to create a branding identity for the TalentMap application. This process will go through rounds of mood boarding, design studios, client interactions, sketches, branding iterations and plateform branding itegration. 
