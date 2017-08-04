@@ -31,13 +31,10 @@ One of the most critical aspects of any project is the vision and principles. Th
 * Bidding Concerns  
 * Career Fulfillment  
 
-### Objective 1: Transparency  
+### Objective 1: Bidder Needs  
 **Sub-Themes**  
-Bidders felt that transparency is an issue within the Department of State. Users are wanting to know the Bureau’s and State side inconsistencies during the bidding process. Allowing transparency during the process will allow bidders an ease of mind.
+Over and over, we heard Bidders expressing their needs to better themselves, their familes and their careers. With these priorities and requirements this will help them be safe at their jobs. 
 
-
-
-  
 <table>
   <tr>
     <th>Networking</th>
@@ -66,4 +63,34 @@ Bidders felt that transparency is an issue within the Department of State. Users
   </tr>
 </table>
 
-
+### Objective 1: Transparency  
+**Sub-Themes**  
+Bidders felt that transparency is an issue within the Department of State. Users are wanting to know the Bureau’s and State side inconsistencies during the bidding process. Allowing transparency during the process will allow bidders an ease of mind.
+  
+<table>
+  <tr>
+    <th>Networking</th>
+    <th>Trust</th>
+    <th>Want to Know</th>
+  </tr>
+  <tr>
+    <td>"The bidding process is about WHO YOU KNOW"</td>
+    <td>"The bidding process is not transparent"</td>
+    <td>"The bureau is very secretive"</td>
+  </tr>
+  <tr>
+    <td>"Taking action and word of mouth from other people is important"</td>
+    <td>"There should be transparency, clarity and  fairness in assignments"</td>
+    <td>"A lot of unspoken rules"</td>
+  </tr>
+  <tr>
+    <td>"I've built a relationship with two of them in which they have helped me throughout my career"</td>
+    <td>"I need to know who else is bidding on the position. We need more transparency in the process to relieve stress"</td>
+    <td>"You don't know what the bureaus will do after the bid is submitted"</td>
+  </tr>
+  <tr>
+    <td>"All of us FSO's have a aggressive personalities"</td>
+    <td>"Have spousal number transparent"</td>
+    <td>"I want to see the process more open to Tandems"</td>
+  </tr>
+</table>
