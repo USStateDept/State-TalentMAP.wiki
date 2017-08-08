@@ -8,4 +8,4 @@ This activity allows the team to provide visual representations of branding conc
 ## Style Tiles
 The team created two style tiles for Department of State to visualize potential color conventions for the TalentMap platform.
 
-[View Style Tile](https://github.com/images/styletile_1.png)
+![Style Tile](https://github.com/18F/State-TalentMAP/wiki/images/styletile_1.png)
