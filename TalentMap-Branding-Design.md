@@ -6,3 +6,7 @@ This activity allows the team to provide visual representations of branding conc
 [View Moodboards](https://projects.invisionapp.com/boards/T63ARDSABDNPW/)
 
 ## Style Tiles
+The team created two style tiles for Department of State to visualize potential color conventions for the TalentMap platform.
+
+
+
