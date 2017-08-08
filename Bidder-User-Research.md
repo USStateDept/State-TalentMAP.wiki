@@ -104,4 +104,4 @@ Jenny Townpost: Tandem Bidder with Children
 Kara Batista: Single with Disability
 Tarek Rehman: Single with Children
 
-
+![Style Tile](https://github.com/18F/State-TalentMAP/wiki/images/Persona_ALL_DOSTALENTMAP_v4.png)
