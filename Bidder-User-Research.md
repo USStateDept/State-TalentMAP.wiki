@@ -105,12 +105,8 @@ Kara Batista: Single with Disability
 Tarek Rehman: Single with Children
 
 ![Jenny Townpost](https://github.com/18F/State-TalentMAP/wiki/images/Persona_ALL_DOSTALENTMAP_v4.jpg)
-
 ***
-
 ![Kara Batista](https://github.com/18F/State-TalentMAP/wiki/images/Persona_ALL_DOSTALENTMAP_v42.jpg)
-
 ***
-
 ![Tarek Rehman](https://github.com/18F/State-TalentMAP/wiki/images/Persona_ALL_DOSTALENTMAP_v43.jpg)
 
