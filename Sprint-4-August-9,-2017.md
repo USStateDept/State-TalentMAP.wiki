@@ -21,3 +21,5 @@ On August 9th, the TalentMAP team met to perform a retrospective of the sprint. 
 * Connecting to DoS web services - 7
 * Add Color? - 5
 * Add Marker to Dev. Site to indicate which sprint the updates were last from =) - 4
+
+![Sprint 4 1](https://github.com/18F/State-TalentMAP/wiki/images/sprint4_1.jpg)
