@@ -1,4 +1,4 @@
-On August 9th, the TalentMAP team met to perform a retrospective of the sprint. The team first reviewed _I Wish..._ items from the previous week, and moved on to dot voting. Each team was dot-voted on using the process of every participant having 6 votes, where the first vote is 3 dots, second vote is 2 dots, and third vote is 1 dot. The themes are ordered based on the number of votes they 
+On August 9th, the TalentMAP team met to perform a retrospective of the sprint. The team first reviewed _I Wish..._ items from the previous week, and moved on to dot voting. Each team was dot-voted on using the process of every participant having 6 votes, where the first vote is 3 dots, second vote is 2 dots, and third vote is 1 dot. The themes are ordered based on the number of votes they received.
 
 ## I liked...
 * A+ Design - 14
@@ -16,8 +16,8 @@ On August 9th, the TalentMAP team met to perform a retrospective of the sprint. 
 * Dev site doesn't appear to be up-to-date - 3
 
 ## What if...
-* Chance to showcase to Project sponsors ou4 progress - 14
-* Start applying Branding/Style Tiles to wiresframes - 11
+* Chance to showcase to Project sponsors our progress - 14
+* Start applying Branding/Style Tiles to wireframes - 11
 * Connecting to DoS web services - 7
 * Add Color? - 5
 * Add Marker to Dev. Site to indicate which sprint the updates were last from =) - 4
