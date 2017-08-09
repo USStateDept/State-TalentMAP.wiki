@@ -1,5 +1,5 @@
 Product Management
-* [[Sprint Retro]]
+* [[Sprint Review]]
 * [[Repo Workflow DRAFT]]
 * [[Label Glossary DRAFT]]
 
