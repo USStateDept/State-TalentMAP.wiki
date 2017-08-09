@@ -5,8 +5,12 @@ This activity allows the team to provide visual representations of branding conc
 
 [View Moodboards](https://projects.invisionapp.com/boards/T63ARDSABDNPW/)
 
+## Design Studio
+The design team had the opportunity to help the clients understand the branding strategy by getting them involved in the process. The process involved everyone to sketch ideas in a 2-minute time box and everything that is sketched has no right answer. 
+
+[Insert Design Studio Images]
+
 ## Style Tiles
 The team created two style tiles for Department of State to visualize potential color conventions for the TalentMap platform.
 
-[My Unicorn](https://github.com/styletile_1.png)
-
+![Style Tile](https://github.com/18F/State-TalentMAP/wiki/images/styletile_1.png)
