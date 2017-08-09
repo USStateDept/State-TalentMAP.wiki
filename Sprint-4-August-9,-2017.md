@@ -24,4 +24,4 @@ On August 9th, the TalentMAP team met to perform a retrospective of the sprint. 
 
 ![Sprint 4 1](https://github.com/18F/State-TalentMAP/wiki/images/sprint4_4.jpg)
 ![Sprint 4 2](https://github.com/18F/State-TalentMAP/wiki/images/sprint4_1.jpeg)
-![Sprint 4 3](https://github.com/18F/State-TalentMAP/wiki/images/sprint4_3.jpeg)
+![Sprint 4 3](https://github.com/18F/State-TalentMAP/wiki/images/sprint4_2.jpeg)
