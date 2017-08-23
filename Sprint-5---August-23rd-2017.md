@@ -11,7 +11,6 @@ On August 9 23rd, the TalentMAP team met to perform a retrospective of the sprin
 * IT meeting - 11
 * Badging - 7
 * Github functionality restricted for editing - 3
-* Shanza was gone! - 3
 
 ## What if...
 * Access, email, data web services are big questions. - 9 
