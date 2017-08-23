@@ -15,3 +15,5 @@ Sprint Retros
 [[Sprint 2 - July 12, 2017|Sprint-2-July-12,-2017]]
 
 [[Sprint 4 - August 9th, 2017|Sprint-4-August-9,-2017]]
+
+[[Sprint 5 August 23rd, 2017|Sprint 5 August 23rd, 2017]]
