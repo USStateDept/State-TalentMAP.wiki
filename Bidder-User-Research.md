@@ -1,20 +1,8 @@
-The Bidder User group are the individuals who are going through the extensive bidding process. They are experiencing the full lifecycle of the process from beginning, middle and end. Within this group are subgroups that the team is researching, they are Tandems, Single individuals, individuals who work international, individuals with disabilities and individuals with children.  
+The Bidder User group are the individuals who are going through the extensive bidding process. They are experiencing the full lifecycle of the process from beginning, middle and end. Within this group are subgroups that the team is researching, they are Tandems, Single individuals, individuals who work international, individuals with disabilities and individuals with children. 
+ 
+[[Journey Map Excercise|Journey Map Exercise]]  
 
-# Journey Map Exercise 
-
-- The team had brainstormed, analysis and deconstruct the bidder journey map
-- The team asked questions, discovered possible pain points and started to solve the problem.
-- We started off by creating Proto-Personas **>** Discovered possible roadblocks **>** Asked questions about the bidder experience **>** Then provided possible improvements in the process.
-
-# User Interviews
-
-The Design team has conducted user interviews with a wide range of Bidders that span through different subgroups. With some scheduling challenges, the team was still able to gather viable rich data to understand the bidder user groups mindset. In total, the design team has conducted **25 user interviews.**
-
-Married – **3**  
-Tandems & Tandem’s w/ children – **11**   
-Single w/ children, Single – **9**  
-Single w/ Self-Identified Disability – **1**  
-Individual with Pro-Bid insight – **1**  
+[[User Interviews|User Interviews]]
 
 
 # Synthesis  
@@ -96,3 +84,17 @@ Over and over, we heard Bidders expressing their needs to better themselves, the
   </tr>
  
 </table>
+
+# Personas
+The data we synthesized gave the team an opportunity to create personas to empathize and put tangible names and behaviors into our work. **Our three personas represent** a wide arrange of user needs, actions, needs and wants to fully give life to our users along the development process.
+
+Jenny Townpost: Tandem Bidder with Children  
+Kara Batista: Single with Disability  
+Tarek Rehman: Single with Children
+
+![Jenny Townpost](https://github.com/18F/State-TalentMAP/wiki/images/Persona_ALL_DOSTALENTMAP_v4.jpg)
+***
+![Kara Batista](https://github.com/18F/State-TalentMAP/wiki/images/Persona_ALL_DOSTALENTMAP_v42.jpg)
+***
+![Tarek Rehman](https://github.com/18F/State-TalentMAP/wiki/images/Persona_ALL_DOSTALENTMAP_v43.jpg)
+
