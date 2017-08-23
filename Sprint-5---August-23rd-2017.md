@@ -20,5 +20,5 @@ On August 9 23rd, the TalentMAP team met to perform a retrospective of the sprin
 * More automation on builds. - 4
 
 ![Sprint 5 1](https://github.com/18F/State-TalentMAP/wiki/images/sprint5_1.jpg)
-![Sprint 5 2](https://github.com/18F/State-TalentMAP/wiki/images/sprint5_2.jpeg)
-![Sprint 5 3](https://github.com/18F/State-TalentMAP/wiki/images/sprint5_3.jpeg)
+![Sprint 5 2](https://github.com/18F/State-TalentMAP/wiki/images/sprint5_2.jpg)
+![Sprint 5 3](https://github.com/18F/State-TalentMAP/wiki/images/sprint5_3.jpg)
