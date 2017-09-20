@@ -25,3 +25,7 @@ On September 6th, 2017, the TalentMAP team met to perform a retrospective of the
 * Demanded HR/EX participation **physically**? - 4
 * Django roles/permissions vs Active Directory roles? - 4
 * Single POC for long running items - 1
+
+![Sprint 5 1](https://github.com/18F/State-TalentMAP/wiki/images/sprint6_1.jpg)
+![Sprint 5 2](https://github.com/18F/State-TalentMAP/wiki/images/sprint6_2.jpg)
+![Sprint 5 3](https://github.com/18F/State-TalentMAP/wiki/images/sprint6_3.jpg)
