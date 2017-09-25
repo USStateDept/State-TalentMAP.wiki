@@ -6,6 +6,8 @@ The Bidder User group are the individuals who are going through the extensive bi
 
 [[Personas]]
 
+[[Synthesis]]
+
 
 # Synthesis  
 This process provided an opportunity to extract all the interview data from the 25 Bidders. The team utilized methodologies such as affinity mapping, identifying themes, and developing insights from the interview data.  
