@@ -14,6 +14,7 @@ The data we synthesized gave the team an opportunity to create personas to empat
 
 ***
 
+## Design Pivot
 As the project progressed and evolved. The personas were updated to be actionable on future user stories. This creates a focus on future features that will help with decision-making and prioritization. 
 
 ![Jenny Townpost](https://github.com/18F/State-TalentMAP/wiki/images/Persona_ALL_DOSTALENTMAP_v6.jpg)
