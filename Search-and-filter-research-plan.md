@@ -40,9 +40,9 @@ We have three initial hypotheses
 ### Overview
 |Goal   |Method    |
 |:------|:------|
-|Assess relative value of search methods|First click test and questionnaire|
-|Test filter findability|First click test|
-|Improve information hierarchy|Card sort|
+|Assess relative value of search methods|First click test and questionnaire; moderated usability|
+|Test filter findability|First click test; moderated usability|
+|Improve information hierarchy|Card sort; moderated usability|
 
 ### First click
 First click tests measure _where_ testers click first when asked to complete a simple task. 
@@ -59,7 +59,10 @@ In this case, we are asking testers to
 * Enter any other terms they might want 
 
 ### Questionnaire
-Both methods are anonymous, but a questionnaire on both will ask testers to state current grade and skill code. 
+Both methods are anonymous, but a questionnaire on both will ask testers to state current grade and skill code.
+
+### Moderated usability testing 
+Testers will "think aloud" as they perform the same sort of tasks as in the first click test, using a similar Invision mockup. 
  
 ### Recruiting
 We are working from a pre-existing pool of 700 volunteers from the State Department. Partners within the State Department will send the initial recruitment email to 30 - 50 bidders for each method until we have at least 30 responses. 
