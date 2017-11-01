@@ -1,4 +1,4 @@
-## Background
+## Background 
 We are beginning to build position search, display, and filter functionality after initial research with bidders. We have built three main ways to find positions that correspond to our initial hypothesis: that most bidders structure the job search around geographic region. 
 
 We have three ways to start finding positions: 
