@@ -12,4 +12,4 @@ The Bidder User group are the individuals who are going through the extensive bi
 
 ## Iteration
 
-[[Search and filter - unmoderated testing|Search and filter ]]
+[[Search and filter - unmoderated testing|Search-and-filter-research-plan]]
