@@ -15,7 +15,7 @@ Design
 * User Profiles
   * [[Bidder User Group|Bidder Personas]]
   * [[Career Development Officer (CDO)|Career Development Officer Personas]]
-  * [[Assignment Officers (AO)|TalentMap Branding Design]]
+  * [[Assignment Officers (AO)|Assignement Officer Persona]]
 * Branding
   * [[TalentMap Branding|TalentMap Branding Design]]
 * [[Bidder User Research|Bidder-User-Research]]
