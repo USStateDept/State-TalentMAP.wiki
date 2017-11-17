@@ -13,7 +13,7 @@ Design
 * [[Research Strategy|Research-Strategy]]
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
 * User Profiles
-  * [[Bidder User Group|Bidders]]
+  * [[Bidder User Group|Personas]]
   * [[Career Development Officer (CDO)|CDO]]
   * [[Assignment Officers (AO)|TalentMap Branding Design]]
 * Branding
