@@ -12,7 +12,10 @@ Design
 * [[Design Principles|Design-Principles---DRAFT]]
 * [[Research Strategy|Research-Strategy]]
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
-* [[User Profiles|User-Profiles]]
+* User Profiles
+  * [[Bidder User Group|Bidders]]
+  * [[Career Development Officer (CDO)|CDO]]
+  * [[Assignment Officers (AO)|TalentMap Branding Design]]
 * Branding
   * [[TalentMap Branding|TalentMap Branding Design]]
 * [[Bidder User Research|Bidder-User-Research]]
