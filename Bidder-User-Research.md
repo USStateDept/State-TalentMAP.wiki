@@ -6,10 +6,10 @@ The Bidder User group are the individuals who are going through the extensive bi
 
 [[User Interviews|User Interviews]]
 
-[[Personas]]
+[[Bidder Personas]]
 
 [[Synthesis]]
 
 ## Iteration
 
-[[Search and filter - unmoderated testing|Search and filter ]]
+[[Testing search and filter functionality|Search-and-filter]]

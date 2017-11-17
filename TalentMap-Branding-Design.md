@@ -13,5 +13,7 @@ The design team had the opportunity to help the clients understand the branding 
 ## Style Tiles
 The team created two style tiles for Department of State to visualize potential color conventions for the TalentMap platform.
 
-![Style Tile](https://github.com/18F/State-TalentMAP/wiki/images/Style Tile 1.png)  
-![Style Tile](https://github.com/18F/State-TalentMAP/wiki/images/Style Tile 2 Copy.png)
+## Option 1
+![Style Tile](https://github.com/18F/State-TalentMAP/wiki/images/StyleTile1.png)  
+## Option 2  
+![Style Tile](https://github.com/18F/State-TalentMAP/wiki/images/StyleTile2Copy.png)
