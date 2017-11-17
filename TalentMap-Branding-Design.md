@@ -8,7 +8,9 @@ This activity allows the team to provide visual representations of branding conc
 ## Design Studio
 The design team had the opportunity to help the clients understand the branding strategy by getting them involved in the process. The process involved everyone to sketch ideas in a 2-minute time box and everything that is sketched has no right answer. 
 
-[Insert Design Studio Images]
+![Design Studio 1 Image](https://github.com/18F/State-TalentMAP/wiki/images/1.jpg)
+![Design Studio 2 Image](https://github.com/18F/State-TalentMAP/wiki/images/2.jpg) 
+![Design Studio 3 Image](https://github.com/18F/State-TalentMAP/wiki/images/3.jpg)  
 
 ## Style Tiles
 The team created two style tiles for Department of State to visualize potential color conventions for the TalentMap platform.
