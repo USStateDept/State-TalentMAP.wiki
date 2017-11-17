@@ -14,7 +14,7 @@ Design
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
 * User Profiles
   * [[Bidder User Group|Bidder Personas]]
-  * [[Career Development Officer (CDO)|Career Development Officers Personas]]
+  * [[Career Development Officer (CDO)|Career Development Officer Personas]]
   * [[Assignment Officers (AO)|TalentMap Branding Design]]
 * Branding
   * [[TalentMap Branding|TalentMap Branding Design]]
