@@ -1,6 +1,6 @@
 After conducting user interviews with Assignment Officers, we synthesized what they told us into personas -- fictional characters who demonstrate real people's goals, activities, and frustrations. Our persona represents a wide arrange of user needs, actions, needs and wants to fully give life to our users along the development process.
 
-**Wendy Woodard:** Mid-level Assignments OFficer
+**Wendy Woodward:** Mid-level Assignments OFficer
 
 ***
 
