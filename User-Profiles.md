@@ -15,8 +15,18 @@ Married
 Married with Children
 
 ## Career Development Officers (CDO)
-This user group is current Foreign Service Officers with responsibilities to assist Bidders on their path in their careers. 
+This user group is current DoS HR/CDA with responsibilities to assist and advice Bidders on their career path,
 
 Entry-Level Career Development Officers  
 Mid-Level Career Development Officers  
-Senior-Level Career Development Officers
+Senior-Level Career Development Officers  
+
+
+## Assignments Officer (AO)
+This user group is current DoS HR/CDA with responsibilities to work directly with the Bureau Reps. Their main focus is advising the Bureaus on Post Position preparedness. 
+
+Mid-Level Assignment Officers  
+Senior-Level Assignment Officers
+PSP Assignment Officers
+Career Development Assignment Officers
+
