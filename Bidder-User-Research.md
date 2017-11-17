@@ -6,7 +6,7 @@ The Bidder User group are the individuals who are going through the extensive bi
 
 [[User Interviews|User Interviews]]
 
-[[Personas]]
+[[Bidder Personas]]
 
 [[Synthesis]]
 
