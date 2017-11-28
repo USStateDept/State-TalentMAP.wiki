@@ -19,6 +19,7 @@ The Research Strategy is a process driven approach that will help the team bette
 
 ****User Group 2:**** Career Development Officer  
 ****User Group 3:**** Assignment Officer
+****User Group 4:**** Bureau Assignment Officer/Bureau Rep
  
 
 
