@@ -11,6 +11,7 @@ Development
 Design
 * [[Design Principles|Design-Principles---DRAFT]]
 * [[Research Strategy|Research-Strategy]]
+* [[Content Styleguide|Content-styleguide]]
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
 * User Profiles
   * [[Bidder User Group|Bidder Personas]]
