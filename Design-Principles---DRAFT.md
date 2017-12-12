@@ -14,3 +14,14 @@ Changes in the interface derive their energy from user actions. The user is the 
 
 ### Excel the system to match the user’s needs
 Create a clear purpose and goals. Let the user be guided with transparency and a solid foundation.
+
+### Push the NO as soon as possible (don’t ghost)
+Every decisive NO means a decisive follow-up action for
+every user. Provide users with determinant paths of action
+and shrink times spent in opaque process boxes.
+
+### Adapt to global access
+Global, not local (even continental) variation affects
+the consistency of the user experience, but it must not affect
+the enablement. The user must receive the best experience
+for their locality.
