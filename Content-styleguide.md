@@ -58,34 +58,47 @@ As you continue to build out your site, add to this list.
 **cable:** A secure text message sent from one State department location to others. 
 **bureau:** The organization sponsoring a position. Most bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym -- State Department employees often use acronyms to refer to regional bureaus.  
 
-* **AF**: Bureau of African Affairs
-* **EAP**: Bureau of East Asian and Pacific Affairs
-* **EUR**: Bureau of European and Eurasian Affairs
-* **NEA**: Bureau of Near Eastern Affairs
-* **WHA**: Bureau of Western Hemispheric Affairs
-* **SCA**: Bureau of South and Central Asian Affairs**
-* **IO**: Bureau of International Organization Affairs**
-
 **career development officer (CDO)**: 
+
 **career track**: Both generalists and specialists have a chosen competency, called a career track. [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/).
+
 **cone**: A cone is a colloquial synonym for a generalist career track. Bids can be "in cone" (for a position within one's designated career track" or "out of cone." Do not use _cone_ in UI copy. Use _career track_ instead. 
+
 **Cost of living adjustment (COLA)**: A salary adjustment to account for higher costs of living at a post.
+
 **curtail**: To leave a position before one’s estimated time of departure
+
 **foreign service officer (generalist)** Foreign Service Officers are also called _generalists_. 
 **foreign service specialist (specialist)**: The Foreign Service also as 19 **specialized** professional career tracks that require very specific skills. _Specialists_ stay within one track throughout their career. [Learn more](https://careers.state.gov/work/foreign-service/specialist/career-tracks/).
+
 **incumbent**: The individual currently serving in the position.
+
 **danger pay**: A salary adjustment to compensate for potential physical jeopardy. 
+
 **decline**: To reject a handshake offer before panelling
+
 **domestic**: Describes posts in the United States.
+
 **grade**: The candidate’s expected grade level for a position. (Find a full listing of grade levels, along with requirements to attain those grades, here.)
+
 **handshake**: a tentative offer of a position, to be confirmed at panel 
+
 **hardship**: a significant environmental 
+
 **Language requirements**: A term used to indicate positions that require applicants to speak languages other than English. 
+
 **panel**: a meeting of CDOs and AOs to decide who will get the position. 
+
 **post**: The geographic location of the position. 
+
 **pull back**: to retract a bid from consideration before it moves to panel. Also known as “withdraw.” 
+
 **R/R**: Rest & Recuperation
+
 **skill code**: A numeric code associated with a positions’ functional duties. Colloquially, “skill code” also refers to a title associated with that code. There are [XX] 
+
 **specialty**: 
+
 **time of estimated departure**:  
+
 **tour of duty**: The duration and R/R schedule of the position.
