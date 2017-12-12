@@ -57,6 +57,7 @@ As you continue to build out your site, add to this list.
 **assignments officer (AO)**: 
 **cable:** A secure text message sent from one State department location to others. 
 **bureau:** The organization sponsoring a position. Most bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym -- State Department employees often use acronyms to refer to regional bureaus.  
+
 * **AF**: Bureau of African Affairs
 * **EAP**: Bureau of East Asian and Pacific Affairs
 * **EUR**: Bureau of European and Eurasian Affairs
@@ -64,6 +65,7 @@ As you continue to build out your site, add to this list.
 * **WHA**: Bureau of Western Hemispheric Affairs
 * **SCA**: Bureau of South and Central Asian Affairs**
 * **IO**: Bureau of International Organization Affairs**
+
 **career development officer (CDO)**: 
 **career track**: Both generalists and specialists have a chosen competency, called a career track. [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/).
 **cone**: A cone is a colloquial synonym for a generalist career track. Bids can be "in cone" (for a position within one's designated career track" or "out of cone." Do not use _cone_ in UI copy. Use _career track_ instead. 
