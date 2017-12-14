@@ -13,7 +13,6 @@ TalentMAP should sound like the people working at the Department of State:
 * Professional
 * Enthusiastic
 * Welcoming
-* Honest
 
 The tone you choose for a certain type of content should reflect your user’s emotional state at the time they’re accessing that content. For example, the tone of error messaging should be more serious and helpful than the tone of landing-page copy. For more on choosing appropriate tones, please refer to the [18F Content Guide](https://content-guide.18f.gov/voice-and-tone/).
 
@@ -24,12 +23,12 @@ We recommend the following capitalization guidelines:
 
 * Use title case for page titles, h1s, and chart headings.
 * Use sentence case for other titles, headings, and subheadings (h2-h4).
-* Unless starting a sentence, do not capitalize “the” before a proper noun (for example: the U.S. Department of State).
+* Unless starting a sentence, do not capitalize “the” before a proper noun (for example: _the U.S. Department of State_).
 * Do not capitalize official titles unless they precede a name.
 * Capitalize the names of racial, linguistic, tribal, religious, and national groupings of people.
-* Do not capitalize federal or government. 
+* Do not capitalize _federal_ or _government_. 
 
-See the Specific words and phrases section for additional capitalization guidelines.
+See the _Specific words and phrases_ section for additional capitalization guidelines.
 
 ## Punctuation
 * Use the Oxford (serial) comma.
@@ -42,10 +41,10 @@ Acronyms are a type of abbreviation; for simplicity, this guide will use only th
 Whenever possible, avoid acronyms. They can confuse readers, especially those who may not be familiar with your site or the concepts it addresses.
 
 In some cases, you won’t be able to avoid using acronyms. If you must use them:
-* On first use, spell the full word and immediately follow it with the acronym in parentheses: _General Services Administration (GSA)_. 
-* On subsequent uses, use only the acronym: _GSA_. 
+* On first use, spell the full word and immediately follow it with the acronym in parentheses: _the Family Liaison Office (FLO)_. 
+* On subsequent uses, use only the acronym: _FLO_. 
 * For acronyms that are used only once or twice on a page, or are very short, do not use the acronym. 
-* Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
+* Do not include the definite article ("the") in front of abbreviated government agencies (use _FLO_, not _the FLO_).
 
 ## Specific words and phrases
 This section addresses specialized words and phrases used within the bidding process and so within TalentMAP. Each bold term shows the accepted form of the word (in terms of spelling, capitalization, and punctuation), with accompanying text describing meaning and usage.
@@ -53,9 +52,13 @@ This section addresses specialized words and phrases used within the bidding pro
 As you continue to build out your site, add to this list.
 
 **6/8**
+
 **bidder**: An employee, either a generalist or specialist, who is in the state of ‘bidding’ on a position
+
 **assignments officer (AO)**: 
+
 **cable:** A secure text message sent from one State department location to others. 
+
 **bureau:** The organization sponsoring a position. Most bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym -- State Department employees often use acronyms to refer to regional bureaus.  
 
 **career development officer (CDO)**: 
@@ -69,6 +72,7 @@ As you continue to build out your site, add to this list.
 **curtail**: To leave a position before one’s estimated time of departure
 
 **foreign service officer (generalist)** Foreign Service Officers are also called _generalists_. 
+
 **foreign service specialist (specialist)**: The Foreign Service also as 19 **specialized** professional career tracks that require very specific skills. _Specialists_ stay within one track throughout their career. [Learn more](https://careers.state.gov/work/foreign-service/specialist/career-tracks/).
 
 **incumbent**: The individual currently serving in the position.
@@ -85,20 +89,20 @@ As you continue to build out your site, add to this list.
 
 **hardship**: a significant environmental 
 
-**Language requirements**: A term used to indicate positions that require applicants to speak languages other than English. 
+**language requirement**: A term used to indicate positions that require applicants to speak languages other than English. 
 
-**panel**: a meeting of CDOs and AOs to decide who will get the position. 
+**panel**: An in-person meeting of CDOs and AOs to decide who will get the position. 
 
 **post**: The geographic location of the position. 
 
-**pull back**: to retract a bid from consideration before it moves to panel. Also known as “withdraw.” 
+pull back: To retract a bid from consideration before it moves to panel. Do not use. Instead, use **withdraw**. 
 
 **R/R**: Rest & Recuperation
 
-**skill code**: A numeric code associated with a positions’ functional duties. Colloquially, “skill code” also refers to a title associated with that code. There are [XX] 
+**skill code**: A numeric code associated with a positions’ functional duties. Colloquially, “skill code” also refers to a title associated with that code. 
 
 **specialty**: 
 
-**time of estimated departure**:  
+time of estimated departure: The date at which the incumbent intends to leave the position. This date may change based on local circumstances. Equivalent to _arrival date_ or **start date.** For interface copy, such as filters, use _start date_.   
 
 **tour of duty**: The duration and R/R schedule of the position.
