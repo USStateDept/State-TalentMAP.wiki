@@ -103,6 +103,6 @@ pull back: To retract a bid from consideration before it moves to panel. Do not 
 
 **specialty**: 
 
-time of estimated departure: The date at which the incumbent intends to leave the position. This date may change based on local circumstances. Equivalent to _arrival date_ or **start date.** For interface copy, such as filters, use _start date_.   
+time of estimated departure: The date at which the incumbent intends to leave the position. This date may change based on local circumstances. Equivalent to _arrival date_ or **start date.** For UI copy, such as filters, use **start date**.   
 
 **tour of duty**: The duration and R/R schedule of the position.
