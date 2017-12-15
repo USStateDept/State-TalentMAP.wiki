@@ -46,24 +46,26 @@ In some cases, you won’t be able to avoid using acronyms. If you must use them
 * For acronyms that are used only once or twice on a page, or are very short, do not use the acronym. 
 * Do not include the definite article ("the") in front of abbreviated government agencies (use _FLO_, not _the FLO_).
 
+Bureau names are the major exception to this rule. State Department employees often use acronyms to refer to bureaus and the areas they serve. If referring to a bureau in longer blocks of text, always include the acronym.  In UI copy, we place the acronym before the full name, e.g. _(WHA) Bureau of Western Hemispheric Affairs_, to help readers quickly recognize meaningful letter combinations.  
+
 ## Specific words and phrases
 This section addresses specialized words and phrases used within the bidding process and so within TalentMAP. Each bold term shows the accepted form of the word (in terms of spelling, capitalization, and punctuation), with accompanying text describing meaning and usage.
 
 As you continue to build out your site, add to this list.
 
-**6/8**
+**6/8** 
 
-**bidder**: An employee, either a generalist or specialist, who is in the state of ‘bidding’ on a position
+**bidder**: A generalist or specialist who is in the state of ‘bidding’ on a position
 
-**assignments officer (AO)**: 
+**assignments officer (AO)**: The employee responsible for filling the position. 
 
-**cable:** A secure text message sent from one State department location to others. 
+**cable:** A secure text message sent from a State department location.
 
-**bureau:** The organization sponsoring a position. Most bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym -- State Department employees often use acronyms to refer to regional bureaus.  
+**bureau:** The organization sponsoring a position. Most bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym -- State Department employees often use acronyms to refer to regional bureaus. In UI copy, put the acronym before the full name, eg: _(WHA) Bureau of Western Hemispheric Affairs_.  
 
-**career development officer (CDO)**: 
+**career development officer (CDO)**: An officer responsible for helping others find and successfully bid for appropriate positions for their career goals.
 
-**career track**: Both generalists and specialists have a chosen competency, called a career track. [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/).
+**career track**: A chosen professional competency. Each  [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/).
 
 **cone**: A cone is a colloquial synonym for a generalist career track. Bids can be "in cone" (for a position within one's designated career track" or "out of cone." Do not use _cone_ in UI copy. Use _career track_ instead. 
 
@@ -75,27 +77,27 @@ As you continue to build out your site, add to this list.
 
 **foreign service specialist (specialist)**: The Foreign Service also as 19 **specialized** professional career tracks that require very specific skills. _Specialists_ stay within one track throughout their career. [Learn more](https://careers.state.gov/work/foreign-service/specialist/career-tracks/).
 
-**incumbent**: The individual currently serving in the position.
+**incumbent**: The person currently holding the position.
 
 **danger pay**: A salary adjustment to compensate for potential physical jeopardy. 
 
-**decline**: To reject a handshake offer before panelling
+**decline**: To reject a handshake offer before panelling. 
 
 **domestic**: Describes posts in the United States.
 
-**grade**: The candidate’s expected grade level for a position. (Find a full listing of grade levels, along with requirements to attain those grades, here.)
+**grade**: The candidate’s expected seniority level for a position. (Find a full listing of grade levels, along with requirements to attain those grades, here.)
 
-**handshake**: a tentative offer of a position, to be confirmed at panel 
+**handshake**: A tentative offer of a position granted by an AO. Handshakes are confirmed at panel. 
 
-**hardship**: a significant environmental 
+**hardship**: An environmental condition that, in comparison to North American conditions, 
 
-**language requirement**: A term used to indicate positions that require applicants to speak languages other than English. 
+**language requirement**: A emands knowledge of languages other than English. 
 
-**panel**: An in-person meeting of CDOs and AOs to decide who will get the position. 
+**panel**: An in-person meeting of CDOs, AOs, and bureau representatives to decide who will get the position. 
 
-**post**: The geographic location of the position. 
+**post**: The geographic location of the position. Also, the local organization within a bureau that oversees the position. 
 
-pull back: To retract a bid from consideration before it moves to panel. Do not use. Instead, use **withdraw**. 
+pull back: To retract a bid from consideration before it moves to panel. Avoid. Instead, use **withdraw**. 
 
 **R/R**: Rest & Recuperation
 
