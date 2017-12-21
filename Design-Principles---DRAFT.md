@@ -12,9 +12,6 @@ Common design patterns will familiarize the user with elements which they alread
 ### Making the user feel important
 Changes in the interface derive their energy from user actions. The user is the first consideration and sites are designed with the needs of the user in mind.
 
-### Excel the system to match the user’s needs
-Create a clear purpose and goals. Let the user be guided with transparency and a solid foundation.
-
 ### Push the NO as soon as possible (don’t ghost)
 Every decisive NO means a decisive follow-up action for
 every user. Provide users with determinant paths of action
