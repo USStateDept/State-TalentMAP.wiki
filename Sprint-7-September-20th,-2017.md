@@ -17,5 +17,5 @@ On September 20th, the TalentMAP team met to perform a retrospective of the spri
 * Cadence to SSO meetings - 10
 
 ![Sprint 7](https://github.com/18F/State-TalentMAP/wiki/images/Sprint7.JPG)
-![Sprint 7_](https://github.com/18F/State-TalentMAP/wiki/images/Sprint7.JPG)
-![Sprint 7__](https://github.com/18F/State-TalentMAP/wiki/images/Sprint7.JPG)
+![Sprint 7_](https://github.com/18F/State-TalentMAP/wiki/images/Sprint7_.JPG)
+![Sprint 7__](https://github.com/18F/State-TalentMAP/wiki/images/Sprint7__.JPG)
