@@ -26,9 +26,9 @@ I wish...
 
 What if...
 
-![Kanban 1 - I like](https://github.com/18F/State-TalentMAP/wiki/images/Kanban_1.JPG)
-![Kanban 2 - I wish](https://github.com/18F/State-TalentMAP/wiki/images/Kanban_2.JPG)
-![Kanban 3 - I wish](https://github.com/18F/State-TalentMAP/wiki/images/Kanban_3.JPG)
+![Kanban 1 - I like](https://github.com/18F/State-TalentMAP/wiki/images/Sprint7.JPG)
+![Kanban 2 - I wish](https://github.com/18F/State-TalentMAP/wiki/images/Sprint7_.JPG)
+![Kanban 3 - I wish](https://github.com/18F/State-TalentMAP/wiki/images/Sprint7__.JPG)
 
 Kanban1Review_TalentMap_20171205_v2.pptx
 
