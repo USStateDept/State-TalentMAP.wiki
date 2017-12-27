@@ -29,3 +29,5 @@ Sprint 9
 [[Sprint 10 - November 1st, 2017|Sprint-10-November-1st-2017]]
 
 [[Sprint 11 - November 15th, 2017|Sprint-11-November-15th-2017-copy]]
+
+[[Kanban 1 - December 6th, 2017|Kanban-1-December-6th-2017]]
