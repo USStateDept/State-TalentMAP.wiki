@@ -15,3 +15,7 @@ On September 20th, the TalentMAP team met to perform a retrospective of the spri
 * Shanza is rolling off project - 16 
 * Logo - 12
 * Cadence to SSO meetings - 10
+
+![Sprint 7](https://github.com/18F/State-TalentMAP/wiki/images/sprint7.JPG)
+![Sprint 7_](https://github.com/18F/State-TalentMAP/wiki/images/sprint7_.JPG)
+![Sprint 7__](https://github.com/18F/State-TalentMAP/wiki/images/sprint7__.JPG)

@@ -9,10 +9,16 @@ Development
 * [[QASP]]
 
 Design
-* [[User Profiles|User-Profiles]]
-* [[Research Strategy|Research-Strategy]]
-* [[Design Sprint Workflow|Design-Sprint-Workflow]]
 * [[Design Principles|Design-Principles---DRAFT]]
-* [[TalentMap Branding|TalentMap Branding Design]]
+* [[Research Strategy|Research-Strategy]]
+* [[Content Styleguide|Content-styleguide]]
+* [[Design Sprint Workflow|Design-Sprint-Workflow]]
+* User Profiles
+  * [[Bidder User Group|Bidder Personas]]
+  * [[Career Development Officer (CDO)|Career Development Officer Personas]]
+  * [[Assignment Officers (AO)|Assignement Officer Persona]]
+* Branding
+  * [[TalentMap Branding|TalentMap Branding Design]]
 * [[Bidder User Research|Bidder-User-Research]]
 * [[Career Development Officer User Research|Career-Development-Officer-(CDO)-User-Research]]
+* [[Assignment Officer User Research |Assignment Offcicer User Research]]

@@ -14,8 +14,22 @@ Sprint Retros
 
 [[Sprint 2 - July 12, 2017|Sprint-2-July-12,-2017]]
 
+[[Sprint 3 - July 26, 2017|Sprint-3-July-26,-2017]]
+
 [[Sprint 4 - August 9th, 2017|Sprint-4-August-9,-2017]]
 
 [[Sprint 5 - August 23rd, 2017|Sprint-5-August-23rd,-2017]]
 
+[[Sprint 6 - September 6th, 2017|Sprint-6-September-6th,-2017]]
+
 [[Sprint 7 - September 20th, 2017|Sprint-7-September-20th,-2017]]
+
+[[Sprint 8 - October 4th, 2017|Sprint-8-October-4th,-2017]]
+
+[[Sprint 9 - October 18th, 2017|Sprint-9-October-18th,-2017]]
+
+[[Sprint 10 - November 1st, 2017|Sprint-10-November-1st-2017]]
+
+[[Sprint 11 - November 15th, 2017|Sprint-11-November-15th-2017-copy]]
+
+[[Kanban 1 - December 6th, 2017|Kanban-1-December-6th-2017]]
