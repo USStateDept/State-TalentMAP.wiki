@@ -10,5 +10,3 @@ _Shanza thinking of questions for the exercise._
 _A view of the exercise. The design created a proto-persona and asked questions about the current journey maps._ 
 
  
-# Questions from the Exercise
- 
