@@ -1,1 +1,17 @@
  This portion of the user research will involve 7-10 Career Development Officer's, users that work directly to the bidder user group. 
+
+## Discovery
+ 
+[[Journey Map Exercise| Career Development Officer Journey Map Exercise]]  
+
+[[User Interviews|User Interviews]]
+
+[[Career Development Officer Personas]]
+
+[[Synthesis]]
+
+## Iteration
+
+[[CDO Design Studio | CDO Design Studio]]
+
+[[Paper Prototyping Usability Testing | Paper Prototyping Usability Testing with CDO]]
