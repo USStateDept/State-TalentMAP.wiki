@@ -2,7 +2,7 @@
 
 ## Discovery
  
-[[Journey Map Exercise|Journey Map Exercise]]  
+[[Journey Map Exercise| Career Development Officer Journey Map Exercise]]  
 
 [[User Interviews|User Interviews]]
 
