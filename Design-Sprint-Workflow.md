@@ -6,7 +6,7 @@ The Design Sprint Workflow showcases the different steps the team will go throug
 
 * Planning (1-3 hours)  
 
-* Research (50%) Days 1 - 3  
+* User Research (50%) Days 1 - 3  
 
 * Modeling/Documenting Days 3 - 5 (This is a bridge between Research and Design)
 
