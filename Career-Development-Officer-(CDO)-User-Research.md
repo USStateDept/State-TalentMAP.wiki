@@ -12,6 +12,6 @@
 
 ## Iteration
 
-[[Design Studio | CDO Design Studio]]
+[[CDO Design Studio | CDO Design Studio]]
 
-[[Usability Testing | Paper Prototyping Usability Testing with CDO]]
+[[Paper Prototyping Usability Testing | Paper Prototyping Usability Testing with CDO]]
