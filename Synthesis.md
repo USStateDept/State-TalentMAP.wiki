@@ -24,56 +24,63 @@ CDO’s go through different stories and experiences but their purpose to coach 
   </tr>
   <tr>
     <td>“Be empowered by this knowledge”</td>
-    <td>“I LIKE WORKING WITH PEOPLE”</td>
-    <td>"The bureau is very secretive"</td>
+    <td>“My role as a CDO is easier than AO”</td>
+    <td>"Clients confuse me for AO"</td>
   </tr>
   <tr>
-    <td>"Taking action and word of mouth from other people is important"</td>
-    <td>"There should be transparency, clarity and  fairness in assignments"</td>
-    <td>"A lot of unspoken rules"</td>
+    <td>"I LIKE WORKING WITH PEOPLE"</td>
+    <td>"Guide people into their assignments is the goal"</td>
+    <td>"Clients think they are working with positions"</td>
   </tr>
   <tr>
-    <td>"I've built a relationship with two of them in which they have helped me throughout my career"</td>
-    <td>"I need to know who else is bidding on the position. We need more transparency in the process to relieve stress"</td>
-    <td>"You don't know what the bureaus will do after the bid is submitted"</td>
+    <td>"It is gratifying on what I've learn on this job. Its helpful"</td>
+    <td>"A good window into HR side of foreign service"</td>
+    <td>"CDO has special responsibilities"</td>
   </tr>
   <tr>
-    <td>"All of us FSO's have a aggressive personalities"</td>
-    <td>"Have spousal number transparent"</td>
-    <td>"I want to see the process more open to Tandems"</td>
+    <td>"My priority is my clients"</td>
+    <td>"Learning something new everyday"</td>
+    <td></td>
   </tr>
 </table>
 
-### Objective 1: Bidder Needs  
+### Objective 1: Priorities 
 **Sub-Themes**  
-Over and over, we heard Bidders expressing their needs to better themselves, their families and their careers. With these priorities and requirements this will help them be safe at their jobs. 
+CDO’s constantly work with a large number of clients and the interviews allowed us to see how they interact and organize their time with their projects and clients. 
 
   
 <table>
   <tr>
-    <th>Priorities</th>
-    <th>Location</th>
-    <th>The System</th>
-    <th>Tandem</th>
+    <th>Workload</th>
+    <th>Availability</th>
+    <th>Personal Organization</th>
+    <th>CDO Training</th>
+    <th>Advising</th>
+    <th>Bureau Knowledge</th>
   </tr>
   <tr>
-    <td>"I chose the job NOW because of the BOSS"</td>
-    <td>"When looking at posts make sure the family is safe (for kids and husband)"</td>
-    <td>"I had a situation when I KNEW I got the job and got an early handshake but DID NOT get it"</td>
-    <td>"Keep TANDEMS in mind!"</td>
+    <td>"I have 400 clients"</td>
+    <td>"50% on CDO client orientated issues"</td>
+    <td>"I have a system on my job: "I don't leave the office until I email everyone"</td>
+    <td>"1 week CDO training helped to learn about her role as a CDO"</td>
+    <td>"Crisis clients always go first"</td>
+    <td>"It’s important to make sure her bureau needs to understand"</td>
   </tr>
   <tr>
-    <td>"Can wheelchairs go on the busses?"</td>
-    <td>"I need to look for schooling for my kids when I am looking for jobs"</td>
-    <td>"The bidding process is not easy!"</td>
-    <td>"Both children are seperated so that the wife has one child on one post and the husband has the other child at another post
-"</td>
+    <td>"Some times emails gets lost in the 100 emails that day"</td>
+    <td>"The more senior you become the HR process becomes an important job"</td>
+    <td>"The "client folder" is a Shared Folder on Outlook"</td>
+    <td>"Some days I work with 40% of my time with my clients"</td>
+    <td>"80 positions but only 50 people to fill"</td>
+    <td>"Reaches out to Bureau for important questions"</td>
   </tr>
   <tr>
-    <td>"You need a mentor/ Guardian Angel"</td>
-    <td>"I will quit if I am placed in China because of environmental issues"</td>
-    <td>"I suggest when a short list is create it should be on the system"</td>
-    <td>"Bidding is getting worse and worse while I am finding jobs with my husband"</td>
+    <td>"When request from client comes through I will get it done"</td>
+    <td>"100% of my time is spent on CDO tasks"</td>
+    <td>"The MAIN THING varies on panel action: "Make sure everyone is on the same page"</td>
+    <td>"Everyone's trying to improve the HR office"</td>
+    <td>"BIDDING IS THE BIGGEST TOPIC TO GO OVER"</td>
+    <td>"It's important to keep a relationship with the bureau's"</td>
   </tr>
  
 </table>
