@@ -6,7 +6,7 @@ This portion of the user research will involve 7-10 Assignment Officer's, users 
 
 [[User Interviews|AO User Interviews]]
 
-[[Career Development Officer Personas]]
+[[Assignment Officer Personas]]
 
 [[Synthesis]]
 
