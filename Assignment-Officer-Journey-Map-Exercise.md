@@ -13,22 +13,26 @@ _The team utilizing Mural to conduct the exercise remotely to extract any questi
  Below are some examples we have compiled before moving forward with creating interview questions. 
 
 ## Start
-* How does someone become a CDO? (Interviews? Promotion? Word of mouth? Retention problems? Tenure?)
-* How long does the training process take for a CDO? Is training in a particular region/area? Virtual/In Person?
-* Do all CDOs have the same responsibilities throughout DoS? (Domestic and international)
-* How are CDO’s maintaining all post positions ? *I think you are asking how are they provided information from all the Bureaus, right? 
+* How long does the training process take for a AO? Is training in a particular region/area? Virtual/In Person?  How long was your official training for the job and how long did it take for you to feel proficient in your role as an AO in HR/CDA? 
+* What is the commitment in being an AO? Or describe the job responsibilities of an AO
+* Do all AO’s have the same responsibilities throughout HR/CDA?.  Does the AO role within Bureaus differ by regional or functional bureau?  ( 
+* Are AO’s located domestically (similar to CDO’s?)
+* As an AO do you specifically work with one or more regional and/or functional Bureau s?
+* How many AO’s within each Bureau do you work with? 
+* How did you build a relationship with the Bureau AO's (is it part of the job?)?  
+* How often do AO’s communicate with the Bureau’s Human Resource Officers and/or Bureau Assignment Officers?
+
 
 ## Networking
-* How do CDO’s determine an ideal candidate/bidder?
-* What factors do the CDO’s, the Bureau and the post consider to move the bidders forward for a handshake?
-* Does the CDO have to meet specific timelines and expectations before they’re assigned a bidder?
-* How is the reviewing process facilitated? (Email, spreadsheets, paper?) 
-* How are Bureau, Post and CDO’s communicating?
+* Do AO’s work on other tasks/projects?  
+* Do AO’s continue to work with the Bureau’s during the “Networking Phase” of the bidding process to determine the best candidate for the position?
+* Do AO’s communicate with Bidders during the bidding process?  
+
 
 ## Selection
-* Do the bidders have the same CDO throughout their careers as bidders? Or do their CDO’s change?
-* Are CDO’s connected to AO’s directly from the start?
-* Is there a timeline when the CDO enters the handshake agreement into FSBid
-* How are AO’s notified after the CDO enters the “handshake agreement”?
+* How often do AO’s change bureau's throughout their HR/CDA AO assignment? How often do you backup other Aos portfolios?  
+* Are AO’s assigned to CDO’s? No they are assigned by Bureau (regional or functional 
+* How are AO’s notified for the “Handshake Agreement” (email, phone, in-person)?
+* How are “Handshake Agreements” tracked for the AO’s?
 
 
