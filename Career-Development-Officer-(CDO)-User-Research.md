@@ -1,4 +1,4 @@
- This portion of the user research will involve 7-10 Career Development Officer's, users that work directly to the bidder user group. 
+This portion of the user research will involve 7-10 Career Development Officer's, users that work directly to the bidder user group. 
 
 ## Discovery
  
