@@ -8,7 +8,7 @@ This portion of the user research will involve 7-10 Career Development Officer's
 
 [[Career Development Officer Personas]]
 
-[[User Research Synthesis]]
+[[Synthesis]]
 
 ## Iteration
 
