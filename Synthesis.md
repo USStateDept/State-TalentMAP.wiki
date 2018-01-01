@@ -1,29 +1,30 @@
-This process provided an opportunity to extract all the interview data from the 25 Bidders. The team utilized methodologies such as affinity mapping, identifying themes, and developing insights from the interview data.  
+This process provided an opportunity to extract all the interview data from the 10 Career Development Officers (CDO). The team utilized methodologies such as affinity mapping, identifying themes, and developing insights from the interview data.  
  
-**Data Points: 1025**  
+**Data Points: ~637**  
 **Themes: 11**  
-**Sub-Themes: 22**  
+**Sub-Themes: 35**  
 
-One of the most critical aspects of any project is the vision and principles. The interviews provided us insight on user behaviors and stories that would help understand their needs and wants. However, Bidders did voice several other concerns. These concerns were categorized into the following themes:  
-* Transparency  
-* Bidders Needs  
-* Bidding Strategy  
-* Bidding Concerns  
-* Career Fulfillment  
+One of the most critical aspects of any project is the vision and principles. The interviews provided us insight on user behaviors and stories that would help understand their needs and wants. However, CDOs did voice several other concerns. These concerns were categorized into the following themes:  
+* Purpose
+* Priorities 
+* CDO Needs 
+* CDO Actions
+* Balance
 
-### Objective 1: Transparency   
+### Objective 1: Purpose  
 **Sub-Themes**  
-Bidders felt that transparency is an issue within the Department of State. Users are wanting to know the Bureau’s and State side inconsistencies during the bidding process. Allowing transparency during the process will allow bidders an ease of mind.
+CDO’s go through different stories and experiences but their purpose to coach and mentor individuals within the Department of State gives them purpose and importance during their job. 
+
 
 <table>
   <tr>
-    <th>Networking</th>
-    <th>Trust</th>
-    <th>Want to Know</th>
+    <th>Passion</th>
+    <th>Important</th>
+    <th>Confusion</th>
   </tr>
   <tr>
-    <td>"The bidding process is about WHO YOU KNOW"</td>
-    <td>"The bidding process is not transparent"</td>
+    <td>“Be empowered by this knowledge”</td>
+    <td>“I LIKE WORKING WITH PEOPLE”</td>
     <td>"The bureau is very secretive"</td>
   </tr>
   <tr>
