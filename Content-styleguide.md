@@ -67,9 +67,9 @@ As you continue to build out your site, add to this list.
 
 **career track**: A chosen professional competency. Each  [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/).
 
-**cone**: A cone is a colloquial synonym for a generalist career track. Bids can be "in cone" (for a position within one's designated career track" or "out of cone." Do not use _cone_ in UI copy. Use _career track_ instead. 
+**cone**: A cone is a colloquial synonym for a generalist or specialist functional specialization, or track. Bids can be "in cone" (for a position whose skill code belongs to the bidders' specialization) or "out of cone." Each cone contains multiple skill codes.
 
-**Cost of living adjustment (COLA)**: A salary adjustment to account for higher costs of living at a post.
+**Cost of living adjustment (COLA)**: A salary adjustment to account for relatively high everyday expenses at a post.
 
 **curtail**: To leave a position before one’s estimated time of departure
 
@@ -83,15 +83,15 @@ As you continue to build out your site, add to this list.
 
 **decline**: To reject a handshake offer before panelling. 
 
-**domestic**: Describes posts in the United States.
+**domestic**: Describes locations in the United States.
 
 **grade**: The candidate’s expected seniority level for a position. (Find a full listing of grade levels, along with requirements to attain those grades, here.)
 
 **handshake**: A tentative offer of a position granted by an AO. Handshakes are confirmed at panel. 
 
-**hardship**: An environmental condition that, in comparison to North American conditions, 
+**hardship**: An unpleasant or dangerous environmental condition not present in domestic posts.
 
-**language requirement**: A emands knowledge of languages other than English. 
+**language requirement**: The spoken or written fluency languages other than English needed for a position.
 
 **panel**: An in-person meeting of CDOs, AOs, and bureau representatives to decide who will get the position. 
 
@@ -101,10 +101,15 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 
 **R/R**: Rest & Recuperation
 
-**skill code**: A numeric code associated with a positions’ functional duties. Colloquially, “skill code” also refers to a title associated with that code. 
+**skill code**: A four-digit numeric code associated with a positions’ functional duties. Colloquially, “skill code” also refers to descriptive title associated with that code. In UI copy, always link the numeric code and the descriptive title: e.g., _4400 Public Diplomacy. Skill code list [here](https://fam.state.gov/fam/03fah01/03fah012620.html#X2623_3) 
 
 **specialty**: 
 
-time of estimated departure: The date at which the incumbent intends to leave the position. This date may change based on local circumstances. Equivalent to _arrival date_ or **start date.** For UI copy, such as filters, use **start date**.   
+**tour of duty**: The duration and R/R schedule of the position. The standard tour of duty duration is 24 months. Optional: shorten to _tour_. 
 
-**tour of duty**: The duration and R/R schedule of the position.
+**time of estimated departure**: The date at which the incumbent intends to leave the position. This date may change based on local circumstances. Equivalent to _arrival date_ or **start date.** For UI copy, such as filters, use **start date**. Avoid using its acronym, _TED_, as it can be easily confused with _tour end date_.
+
+**tour end date**: end-of-tour.
+
+### References
+- [Acronym list](https://www.state.gov/documents/organization/246046.pdf)
