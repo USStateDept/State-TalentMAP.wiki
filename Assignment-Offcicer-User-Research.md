@@ -1,4 +1,4 @@
-This portion of the user research will involve 7-10 Assignment Officer's, users that work directly with the Bureaus
+This portion of the user research will involve 7-10 Assignment Officers who work directly with the Bureaus
 
 ## Discovery
  
