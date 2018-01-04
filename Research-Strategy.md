@@ -21,9 +21,6 @@ The Research Strategy is a process driven approach that will help the team bette
 ****User Group 3:**** Assignment Officer  
 ****User Group 4:**** Bureau Assignment Officer/Bureau Rep
  
-
-
-
 ## User Research and Design Activities
 The table below outlines activities we will be conducting to get a deeper understanding of the users and the designs:
 
@@ -93,3 +90,4 @@ The table below outlines activities we will be conducting to get a deeper unders
 </tbody>
 </table>
 
+See [detailed research plan](Research-Plan)
