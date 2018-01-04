@@ -105,11 +105,13 @@ post hardship differential: A salary award compensating for dangerous conditions
 
 pull back: To retract a bid from consideration before it moves to panel. Avoid. Instead, use **withdraw**. 
 
-**R&R**: The often-used acronym for _Rest & Recuperation_, paid vacation travel granted to certain posts. The R&R point is typically a relatively luxurious major city that is near the post. For example, the R&R point for Phnom Penh, Cambodia is Sydney, Australia. 
+**R&R**: The often-used acronym for _Rest & Recuperation_, paid vacation travel granted to certain posts. The _R&R location_ is typically a relatively luxurious major city near the post. For example, the R&R point for Phnom Penh, Cambodia is Sydney, Australia. 
 
-> ❓ _Should we use the acronym _R&R and not the whole word?  
+> ❓ Should we recommend an exception to the acronym rule and use _R&R_ instead of the whole word?  
 
 **skill code**: A four-digit numeric code associated with a position's functional duties. Colloquially, _skill code_ also refers to the descriptive title associated with that code. In UI copy, always include both the four-digit code and the text description: e.g., _4400 Public Diplomacy_. Skill code list [here](https://fam.state.gov/fam/03fah01/03fah012620.html#X2623_3) 
+
+> ❓  For UI copy, how should we format the code + text combination? 
 
 **time of estimated arrival (TEA)**: The date on which the incumbent is expected to leave the position. Subject to change based on local circumstances. Equivalent to _arrival date_ or **start date.** 
 
@@ -117,7 +119,7 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 
 **time of estimated departure (TED)**: The date on which the bidder expects to leave the current post. Subject to change based on local circumstances. 
 
-**tour of duty**: The duration and R&R schedule of the position. Optional: shorten to _tour_. 
+**tour of duty (TOD)**: The duration and R&R schedule of the position. Posts have a standard TOD, but each Position can vary. Optional: shorten to _tour_. 
 
 **tour end date**: Easily confused with _time of estimated departure_. 
 
