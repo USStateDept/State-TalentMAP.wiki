@@ -55,23 +55,25 @@ As you continue to build out your site, add to this list.
 
 **6/8** 
 
-**bidder**: A generalist or specialist who is in the state of ‘bidding’ on a position
-
 **assignments officer (AO)**: The employee responsible for filling the position. 
 
-**cable:** A secure text message sent from a State department location.
+**bidder**: An employee who is applying for a position. 
+
+**cable:** A secure text-based message sent from one State department location to another.
 
 **bureau:** The organization sponsoring a position. Most bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym -- State Department employees often use acronyms to refer to regional bureaus. In UI copy, put the acronym before the full name, eg: _(WHA) Bureau of Western Hemispheric Affairs_.  
 
-**career development officer (CDO)**: An officer responsible for helping others find and successfully bid for appropriate positions for their career goals.
+**career development officer (CDO)**: An employee responsible for helping others find and successfully bid for appropriate positions for their career goals.
 
-**career track**: A chosen professional competency. Each  [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/).
+**career track**: A chosen professional competency. [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/).
 
-**cone**: A cone is a colloquial synonym for a generalist or specialist functional specialization, or track. Bids can be "in cone" (for a position whose skill code belongs to the bidders' specialization) or "out of cone." Each cone contains multiple skill codes.
+**cone**: A cone is a colloquial synonym for a generalist or specialist functional field. Bids can be "in cone" (for a position whose skill code belongs to the bidders' specialization) or "out of cone." Each cone contains multiple skill codes.
 
-**Cost of living adjustment (COLA)**: A salary adjustment to account for relatively high everyday expenses at a post.
+**Cost of living allowance (COLA)**: A salary increase to reimburse employees for prices at a foreign post that are higher than same costs in Washington, DC. The specific value of the allowance changes based on local prices. COLA is a colloquial shorthand for what is officially known as _post allowance_. [Learn more about how post allowances are calculated](https://aoprals.state.gov/content.asp?content_id=156&menu_id=75). 
 
 **curtail**: To leave a position before one’s estimated time of departure
+
+**fair share**: A requirement that employees serve in a hardship position every seven (or so) years. The State Department periodically readjusts the hardship differential threshold necessary for a post to count towards a "fair share" position. See _hardship_. 
 
 **foreign service officer (generalist)** Foreign Service Officers are also called _generalists_. 
 
@@ -89,7 +91,9 @@ As you continue to build out your site, add to this list.
 
 **handshake**: A tentative offer of a position granted by an AO. Handshakes are confirmed at panel. 
 
-**hardship**: An unpleasant or dangerous environmental condition not present in domestic posts.
+**hardship**: A dangerous condition not present in Washington, DC. Hardships can include: political violence, poor medical care, and high local crime rates. 
+
+**Home Leave**: Mandatory time spent in the United States between foreign posts. 
 
 **language requirement**: The spoken or written fluency languages other than English needed for a position.
 
@@ -97,19 +101,27 @@ As you continue to build out your site, add to this list.
 
 **post**: The geographic location of the position. Also, the local organization within a bureau that oversees the position. 
 
+post hardship differential: A salary award compensating for dangerous conditions at the post, calculated as a percentage of salary: 5, 10, 15, 20, 25, 30 or 35 percent. Avoid. Instead, shorten to **hardship differential**. 
+
 pull back: To retract a bid from consideration before it moves to panel. Avoid. Instead, use **withdraw**. 
 
-**R/R**: Rest & Recuperation
+**R&R**: The often-used acronym for _Rest & Recuperation_, paid vacation travel granted to certain posts. The R&R point is typically a relatively luxurious major city that is near the post. For example, the R&R point for Phnom Penh, Cambodia is Sydney, Australia. 
 
-**skill code**: A four-digit numeric code associated with a positions’ functional duties. Colloquially, “skill code” also refers to descriptive title associated with that code. In UI copy, always link the numeric code and the descriptive title: e.g., _4400 Public Diplomacy. Skill code list [here](https://fam.state.gov/fam/03fah01/03fah012620.html#X2623_3) 
+> ❓ _Should we use the acronym _R&R and not the whole word?  
 
-**specialty**: 
+**skill code**: A four-digit numeric code associated with a position's functional duties. Colloquially, _skill code_ also refers to the descriptive title associated with that code. In UI copy, always include both the four-digit code and the text description: e.g., _4400 Public Diplomacy_. Skill code list [here](https://fam.state.gov/fam/03fah01/03fah012620.html#X2623_3) 
 
-**tour of duty**: The duration and R/R schedule of the position. The standard tour of duty duration is 24 months. Optional: shorten to _tour_. 
+**time of estimated arrival (TEA)**: The date on which the incumbent is expected to leave the position. Subject to change based on local circumstances. Equivalent to _arrival date_ or **start date.** 
 
-**time of estimated departure**: The date at which the incumbent intends to leave the position. This date may change based on local circumstances. Equivalent to _arrival date_ or **start date.** For UI copy, such as filters, use **start date**. Avoid using its acronym, _TED_, as it can be easily confused with _tour end date_.
+> ❓  For UI copy, such as filters, should we use _start date_? 
 
-**tour end date**: end-of-tour.
+**time of estimated departure (TED)**: The date on which the bidder expects to leave the current post. Subject to change based on local circumstances. 
+
+**tour of duty**: The duration and R&R schedule of the position. Optional: shorten to _tour_. 
+
+**tour end date**: Easily confused with _time of estimated departure_. 
+
+> ❓ Is there a useful difference between _tour end date_ and _time of estimated departure_? 
 
 ### References
 - [Acronym list](https://www.state.gov/documents/organization/246046.pdf)
