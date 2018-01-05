@@ -1,7 +1,7 @@
-This page is compilation of organization information architecture that the team is iterating and understanding for the user groups.
+This page is a compilation of organization information architecture that the team is iterating and understanding for the user groups.
 
 [[Cone]]  
 [[Skill Code]]  
-[[Language]]
+[[Language]]  
 [[Tour of Duty]]
 
