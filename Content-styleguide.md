@@ -53,9 +53,9 @@ This section addresses specialized words and phrases used within the bidding pro
 
 As you continue to build out your site, add to this list.
 
-**6/8** 
+**6/8**: 
 
-**assignments officer (AO)**: The employee responsible for filling the position. 
+**assignments officer (AO)**: A State Department responsible for filling positions. 
 
 **bidder**: An employee who is applying for a position. 
 
@@ -65,31 +65,33 @@ As you continue to build out your site, add to this list.
 
 **career development officer (CDO)**: An employee responsible for helping others find and successfully bid for appropriate positions for their career goals.
 
-**career track**: A chosen professional competency. [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/).
+**career track**: A chosen professional competency. [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/). Sometimes synonymous with _cone_, but not always. 
 
-**cone**: A cone is a colloquial synonym for a generalist or specialist functional field. Bids can be "in cone" (for a position whose skill code belongs to the bidders' specialization) or "out of cone." Each cone contains multiple skill codes.
+**cone**: A cone is a colloquial synonym for a generalist or specialist functional field. Bids can be _in cone_ (for a position whose skill code belongs to the bidders' specialization) or _out of cone._ Each cone has multiple associated skill codes.
 
 **Cost of living allowance (COLA)**: A salary increase to reimburse employees for prices at a foreign post that are higher than same costs in Washington, DC. The specific value of the allowance changes based on local prices. COLA is a colloquial shorthand for what is officially known as _post allowance_. [Learn more about how post allowances are calculated](https://aoprals.state.gov/content.asp?content_id=156&menu_id=75). 
 
-**curtail**: To leave a position before one’s estimated time of departure
-
-**fair share**: A requirement that employees serve in a hardship position every seven (or so) years. The State Department periodically readjusts the hardship differential threshold necessary for a post to count towards a "fair share" position. See _hardship_. 
-
-**foreign service officer (generalist)** Foreign Service Officers are also called _generalists_. 
-
-**foreign service specialist (specialist)**: The Foreign Service also as 19 **specialized** professional career tracks that require very specific skills. _Specialists_ stay within one track throughout their career. [Learn more](https://careers.state.gov/work/foreign-service/specialist/career-tracks/).
-
-**incumbent**: The person currently holding the position.
+**curtail**: To leave a position before one’s _tour end date_. 
 
 **danger pay**: A salary adjustment to compensate for potential physical jeopardy. 
 
 **decline**: To reject a handshake offer before panelling. 
 
-**domestic**: Describes locations in the United States.
+**domestic**: Describes locations in the United States. Use only as an adjective: e.g., _domestic post_. 
+
+**fair share**: A mandate that employees serve at a post with a significant _hardship differential_ every seven (or so) years. The State Department periodically readjusts the percentage threshold necessary for a post to count towards a "fair share" position. See _post hardship differential_. 
+
+**Foreign Service Officer (FSO)** Foreign Service Officers are also called _generalists_. There are six career tracks, or _cones_, within the generalist field. 
+
+**Foreign Service Specialist (FSS)**: The Foreign Service has 19 **specialized** professional career tracks that require very specific skills. _Specialists_ stay within one track throughout their career. [Learn more](https://careers.state.gov/work/foreign-service/specialist/career-tracks/).
+
+**generalist**: See _Foreign Service Officer_. Also used as an adjective: e.g., _generalist career track_. 
+
+**incumbent**: The person currently holding the position.
 
 **grade**: The candidate’s expected seniority level for a position. (Find a full listing of grade levels, along with requirements to attain those grades, here.)
 
-**handshake**: A tentative offer of a position granted by an AO. Handshakes are confirmed at panel. 
+**handshake**: A tentative offer of a position granted by an AO. Handshakes are confirmed at panel. One bidder may have multiple handshakes per bidding cycle, but can only accept one. 
 
 **hardship**: A dangerous condition not present in Washington, DC. Hardships can include: political violence, poor medical care, and high local crime rates. 
 
@@ -113,15 +115,17 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 
 > ❓  For UI copy, how should we format the code + text combination? 
 
-**time of estimated arrival (TEA)**: The date on which the incumbent is expected to leave the position. Subject to change based on local circumstances. Equivalent to _arrival date_ or **start date.** 
+**specialist**: See _Foreign Service Specialist_. Also used as an adjective: e.g. _specialist career track_.  
+
+**time of estimated arrival (TEA)**: The date on which the bidder might arrive at a new position. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Equivalent to _arrival date_. 
 
 > ❓  For UI copy, such as filters, should we use _start date_? 
 
-**time of estimated departure (TED)**: The date on which the bidder expects to leave the current post. Subject to change based on local circumstances. 
+**time of estimated departure (TED)**: The date on which an employee physically leaves their current post. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Avoid using to minimize confusion with _tour end date_. 
 
 **tour of duty (TOD)**: The duration and R&R schedule of the position. Posts have a standard TOD, but each Position can vary. Optional: shorten to _tour_. 
 
-**tour end date**: Easily confused with _time of estimated departure_. 
+**tour end date (TED)**: The date on which the position's tour ends. Easily confused with _time of estimated departure_. 
 
 > ❓ Is there a useful difference between _tour end date_ and _time of estimated departure_? 
 
