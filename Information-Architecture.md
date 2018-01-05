@@ -1,6 +1,6 @@
 This page is compilation of organization information architecture that the team is iterating and understanding for the user groups.
 
-## Cone
+# Cone
 A cone is a colloquial synonym for a generalist or specialist functional field. Bids can be "in cone" (for a position whose skill code belongs to the bidders' specialization) or "out of cone." Each cone contains multiple skill codes.
 
 ## Generalist Cones
@@ -11,7 +11,6 @@ A cone is a colloquial synonym for a generalist or specialist functional field. 
 * Public Diplomacy
 
 ## Specialist Cones
-* Specialist Cones:
 * Administration
 * Construction Engineering
 * Facility Management
@@ -22,15 +21,18 @@ A cone is a colloquial synonym for a generalist or specialist functional field. 
 * Law Enforcement and Security
 
 ## Civic Service Cones (Domestic)
-Civic Service Cones (Domestic)
-Foreign Language & Professional Training
-Budget Administration
-Management Analysis
-Human Resources
-Foreign Affairs
-General Accounting and Administration
-Legal Counsel
-Passport Visa Services
-Public Affairs
-Contract Procurement
-Information Technology Management
+* Civic Service Cones (Domestic)
+* Foreign Language & Professional Training
+* Budget Administration
+* Management Analysis
+* Human Resources
+* Foreign Affairs
+* General Accounting and Administration
+* Legal Counsel
+* Passport Visa Services
+* Public Affairs
+* Contract Procurement
+* Information Technology Management
+
+# Skill Codes
+A cone is a colloquial synonym for a generalist or specialist functional field. Bids can be "in cone" (for a position whose skill code belongs to the bidders' specialization) or "out of cone." Each cone contains multiple skill codes.
