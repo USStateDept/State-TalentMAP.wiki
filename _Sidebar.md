@@ -13,6 +13,7 @@ Design
 * [[Research Strategy|Research-Strategy]]
 * [[Content Styleguide|Content-styleguide]]
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
+* [[Information Architecture]]
 * User Profiles
   * [[Bidder User Group|Bidder Personas]]
   * [[Career Development Officer (CDO)|Career Development Officer Personas]]
