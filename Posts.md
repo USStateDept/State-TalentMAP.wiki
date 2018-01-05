@@ -36,3 +36,36 @@ The geographic location of the position. Also, the local organization within a b
 * Burkina Faso Ouagadougou
 * Burma Rangoon
 * Burundi Bujumbura
+
+# C
+* Cabo Verde Praia
+* Cambodia Phnom Penh
+* Cameroon Douala
+* Cameroon Yaounde
+* Canada Calgary
+* Canada Halifax
+* Canada Montreal
+* Canada Ottawa
+* Canada Quebec City
+* Canada Toronto
+* Canada Vancouver
+* Canada Winnipeg
+* Central African Republic Bangui
+* Chad N'Djamena
+* Chile Santiago
+* China Beijing
+* China Chengdu
+* China Guangzhou
+* China Hong Kong
+* China Shanghai
+* China Shenyang
+* China Wuhan
+* Colombia Bogota
+* Congo, Republic of Brazzaville
+* Congo, Democratic Republic of Kinshasa
+* Costa Rica San Jose
+* Cote d'Ivoire Abidjan
+* Croatia Zagreb
+* Cuba Havana
+* Cyprus Nicosia
+* Czech Republic Prague
