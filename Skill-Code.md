@@ -1,4 +1,3 @@
-# Skill Codes
 A four-digit numeric code associated with a position's functional duties. Colloquially, skill code also refers to the descriptive title associated with that code. In UI copy, always include both the four-digit code and the text description: e.g., 4400 Public Diplomacy
 
 * 2010 Management
