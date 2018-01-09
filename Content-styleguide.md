@@ -130,4 +130,5 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 > ❓ Is there a useful difference between _tour end date_ and _time of estimated departure_? 
 
 ### References
-- [Acronym list](https://www.state.gov/documents/organization/246046.pdf)
+- [Acronym list 1](https://www.state.gov/documents/organization/246046.pdf)
+- [Acronym list 2](https://www.state.gov/documents/organization/122125.pdf)
