@@ -9,7 +9,7 @@ Less is more. Filter out and eliminate the unnecessary data that won’t help th
 ### Creating common user patterns
 Common design patterns will familiarize the user with elements which they already understand. Reduces the amount of learning they need to do, and enables them to get closer to achieving their goal.
 
-### Making the user feel important
+### Transparency 
 Changes in the interface derive their energy from user actions. The user is the first consideration and sites are designed with the needs of the user in mind.
 
 ### Push the NO as soon as possible (don’t ghost)
@@ -22,3 +22,8 @@ Global, not local (even continental) variation affects
 the consistency of the user experience, but it must not affect
 the enablement. The user must receive the best experience
 for their locality.
+
+## Previous Principles
+
+### Making the user feel important
+Changes in the interface derive their energy from user actions. The user is the first consideration and sites are designed with the needs of the user in mind.
