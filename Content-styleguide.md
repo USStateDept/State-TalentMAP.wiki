@@ -67,15 +67,15 @@ As you continue to build out your site, add to this list.
 
 **career track**: A chosen professional competency. [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/). Sometimes synonymous with _cone_, but not always. 
 
-**cone**: A cone is a colloquial synonym for a generalist or specialist functional field. Bids can be _in cone_ (for a position whose skill code belongs to the bidders' specialization) or _out of cone._ Each cone has multiple associated skill codes.
+**cone**: A cone is a colloquial synonym for a generalist or specialist functional field. Bids can be _in cone_ (for a position whose skill code belongs to the bidders' specialization) or _out of cone._ Each cone has multiple associated skill codes. See [[all the cones]|[https://github.com/18F/State-TalentMAP/wiki/Cone]].
 
 **Cost of living allowance (COLA)**: A salary increase to reimburse employees for prices at a foreign post that are higher than same costs in Washington, DC. The specific value of the allowance changes based on local prices. COLA is a colloquial shorthand for what is officially known as _post allowance_. [Learn more about how post allowances are calculated](https://aoprals.state.gov/content.asp?content_id=156&menu_id=75). 
 
-**curtail**: To leave a position before one’s _tour end date_. 
+**curtail**: To voluntarily leave a position before one’s _tour end date_. 
 
 **danger pay**: A salary adjustment to compensate for potential physical jeopardy. 
 
-**decline**: To reject a handshake offer before panelling. 
+**decline**: To reject a handshake offer _before_ panelling. 
 
 **domestic**: Describes locations in the United States. Use only as an adjective: e.g., _domestic post_. 
 
@@ -83,11 +83,11 @@ As you continue to build out your site, add to this list.
 
 **Foreign Service Officer (FSO)** Foreign Service Officers are also called _generalists_. There are six career tracks, or _cones_, within the generalist field. 
 
-**Foreign Service Specialist (FSS)**: The Foreign Service has 19 **specialized** professional career tracks that require very specific skills. _Specialists_ stay within one track throughout their career. [Learn more](https://careers.state.gov/work/foreign-service/specialist/career-tracks/).
+**Foreign Service Specialist (FSS)**: The Foreign Service has 19 professional career tracks that require very specific skills. _Specialists_ stay within one track throughout their career. [Learn more](https://careers.state.gov/work/foreign-service/specialist/career-tracks/) or see [[all the specialities]|[https://github.com/18F/State-TalentMAP/wiki/Cone#specialist-cones]]
 
 **generalist**: See _Foreign Service Officer_. Also used as an adjective: e.g., _generalist career track_. 
 
-**incumbent**: The person currently holding the position.
+**incumbent**: The employee currently holding the position.
 
 **grade**: The candidate’s expected seniority level for a position. (Find a full listing of grade levels, along with requirements to attain those grades, here.)
 
@@ -97,21 +97,21 @@ As you continue to build out your site, add to this list.
 
 **Home Leave**: Mandatory time spent in the United States between foreign posts. 
 
-**language requirement**: The spoken or written fluency languages other than English needed for a position.
+**language requirement**: The spoken or written fluency languages other than English needed for a position. See [[a list of all languages]|[https://github.com/18F/State-TalentMAP/wiki/Language]] tracked by the department.
 
 **panel**: An in-person meeting of CDOs, AOs, and bureau representatives to decide who will get the position. 
 
-**post**: The geographic location of the position. Also, the local organization within a bureau that oversees the position. 
+**post**: The geographic location of the position. Also, the local organization within a bureau that oversees the position. See [[a list of all the posts]|[https://github.com/18F/State-TalentMAP/wiki/Posts]]
 
 post hardship differential: A salary award compensating for dangerous conditions at the post, calculated as a percentage of salary: 5, 10, 15, 20, 25, 30 or 35 percent. Avoid. Instead, shorten to **hardship differential**. 
 
 pull back: To retract a bid from consideration before it moves to panel. Avoid. Instead, use **withdraw**. 
 
-**R&R**: The often-used acronym for _Rest & Recuperation_, paid vacation travel granted to certain posts. The _R&R location_ is typically a relatively luxurious major city near the post. For example, the R&R point for Phnom Penh, Cambodia is Sydney, Australia. 
+**R&R**: The often-used acronym for _Rest & Recuperation_, paid vacation travel granted to certain posts. The _R&R location_, or _R&R point_, is typically a relatively luxurious major city relatively near the post. For example, the R&R point for Phnom Penh, Cambodia is Sydney, Australia. Alternatively, the employee may choose to take R&R in the United States.
 
 > ❓ Should we recommend an exception to the acronym rule and use _R&R_ instead of the whole word?  
 
-**skill code**: A four-digit numeric code associated with a position's functional duties. Colloquially, _skill code_ also refers to the descriptive title associated with that code. In UI copy, always include both the four-digit code and the text description: e.g., _4400 Public Diplomacy_. Skill code list [here](https://fam.state.gov/fam/03fah01/03fah012620.html#X2623_3) 
+**skill code**: A four-digit numeric code associated with a position's functional duties. Colloquially, _skill code_ also refers to the descriptive title associated with that code. In UI copy, always include both the four-digit code and the text description: e.g., _4400 Public Diplomacy_. Skill code list [here](https://fam.state.gov/fam/03fah01/03fah012620.html#X2623_3) or on [[our wiki]|[https://github.com/18F/State-TalentMAP/wiki/Skill-Code]]. 
 
 > ❓  For UI copy, how should we format the code + text combination? 
 
@@ -123,7 +123,7 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 
 **time of estimated departure (TED)**: The date on which an employee physically leaves their current post. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Avoid using to minimize confusion with _tour end date_. 
 
-**tour of duty (TOD)**: The duration and R&R schedule of the position. Posts have a standard TOD, but each Position can vary. Optional: shorten to _tour_. 
+**tour of duty (TOD)**: The duration and R&R schedule of the position. Posts have a standard TOD, but each Position can vary. Optional: shorten to _tour_. See [[all tours of duty]|[https://github.com/18F/State-TalentMAP/wiki/Tour-of-Duty]]. 
 
 **tour end date (TED)**: The date on which the position's tour ends. Easily confused with _time of estimated departure_. 
 
