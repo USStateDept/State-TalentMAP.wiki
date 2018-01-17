@@ -121,13 +121,13 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 
 > ❓  For UI copy, such as filters, should we use _start date_? 
 
-**time of estimated departure (TED)**: The date on which an employee physically leaves their current post. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Avoid using to minimize confusion with _tour end date_. 
+**time of estimated departure (TED)**: The date on which an employee physically leaves their current post. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Roughly equivalent to _tour end date_ and _transfer eligibility date_. Do not use.   
 
 **tour of duty (TOD)**: The duration and R&R schedule of the position. Posts have a standard TOD, but each Position can vary. Optional: shorten to _tour_. See [[all tours of duty]|[https://github.com/18F/State-TalentMAP/wiki/Tour-of-Duty]]. 
 
-**tour end date (TED)**: The date on which the position's tour ends. Easily confused with _time of estimated departure_. 
+**tour end date (TED)**: The month and year during which the current incumbent's tour of duty ends. Equivalent to _time of estimated departure_ and _transfer eligibility date_. 
 
-> ❓ Is there a useful difference between _tour end date_ and _time of estimated departure_? 
+**transfer eligibility date (TED)**: Equivalent to _tour end date_ and _time of estimated departure_. Do not use.  
 
 ### References
 - [Acronym list 1](https://www.state.gov/documents/organization/246046.pdf)
