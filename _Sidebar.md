@@ -9,7 +9,7 @@ Development
 * [[QASP]]
 
 Design
-* [[Design Principles|Design-Principles---DRAFT]]
+* [[Design Principles|Design-Principles]]
 * [[Research Strategy|Research-Strategy]]
 * [[Content Styleguide|Content-styleguide]]
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
