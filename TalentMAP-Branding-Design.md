@@ -1,4 +1,4 @@
-We will be collaborating with Department of State to create a branding identity for the TalentMap application. This process will go through rounds of mood boarding, design studios, client interactions, sketches, branding iterations and platform branding integration. 
+We will be collaborating with Department of State to create a branding identity for the TalentMAP application. This process will go through rounds of mood boarding, design studios, client interactions, sketches, branding iterations and platform branding integration. 
 
 ## Moodboards
 This activity allows the team to provide visual representations of branding concepts in different representations of designs. This can be through texture, typography, User interfaces, photography and etc. The team created mood boards on InVision which can be can be viewed below:
@@ -13,7 +13,7 @@ The design team had the opportunity to help the clients understand the branding 
 ![Design Studio 3 Image](https://github.com/18F/State-TalentMAP/wiki/images/5.jpg)  
 
 ## Style Tiles
-The team created two style tiles for Department of State to visualize potential color conventions for the TalentMap platform.
+The team created two style tiles for Department of State to visualize potential color conventions for the TalentMAP platform.
 
 ## Option 1
 ![Style Tile](https://github.com/18F/State-TalentMAP/wiki/images/StyleTile1.png)  
