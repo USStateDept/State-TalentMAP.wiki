@@ -25,6 +25,6 @@ On January 17th, 2018, the TalentMAP team met to perform a retrospective of the 
 * Automated browser testing - 3
 * Hard break for CDOs - 1
 
-![Sprint 12 - I like](https://github.com/18F/State-TalentMAP/wiki/images/Sprint12_1.JPG)
-![Sprint 12 - I wish](https://github.com/18F/State-TalentMAP/wiki/images/Sprint12_2.JPG)
-![Sprint 12 - What if](https://github.com/18F/State-TalentMAP/wiki/images/Sprint12_3.JPG)
+![Sprint 12 - I like](https://github.com/18F/State-TalentMAP/wiki/images/Sprint12_Like.jpg)
+![Sprint 12 - I wish](https://github.com/18F/State-TalentMAP/wiki/images/Sprint12_Wish.jpg)
+![Sprint 12 - What if](https://github.com/18F/State-TalentMAP/wiki/images/Sprint12_Wonder.jpg)
