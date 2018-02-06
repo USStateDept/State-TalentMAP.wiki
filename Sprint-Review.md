@@ -1,0 +1,1 @@
+At the end of each Sprint, the TalentMAP team gets together to demo new features that have been completed in the most recent sprint.

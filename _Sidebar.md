@@ -19,7 +19,7 @@ Design
   * [[Career Development Officer (CDO)|Career Development Officer Personas]]
   * [[Assignment Officers (AO)|Assignement Officer Persona]]
 * Branding
-  * [[TalentMap Branding|TalentMap Branding Design]]
+  * [[TalentMAP Branding|TalentMAP Branding Design]]
 * [[Bidder User Research|Bidder-User-Research]]
 * [[Career Development Officer User Research|Career-Development-Officer-(CDO)-User-Research]]
 * [[Assignment Officer User Research |Assignment Offcicer User Research]]
