@@ -5,3 +5,9 @@ On January 31st, 2018, the TalentMAP team met to perform a retrospective of the 
 ## I wish...
 
 ## What if...
+
+
+
+![Sprint 13 - I like](https://github.com/18F/State-TalentMAP/wiki/images/Sprint13_Like.jpg)
+![Sprint 13 - I wish](https://github.com/18F/State-TalentMAP/wiki/images/Sprint13_Wish.jpg)
+![Sprint 13 - What if](https://github.com/18F/State-TalentMAP/wiki/images/Sprint13_Wonder.jpg)
