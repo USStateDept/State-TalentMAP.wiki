@@ -127,7 +127,7 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 
 **tour end date (TED)**: The month and year during which the current incumbent's tour of duty ends. Equivalent to _time of estimated departure_ and _transfer eligibility date_. 
 
-**transfer eligibility date (TED)**: Equivalent to _tour end date_ and _time of estimated departure_. Do not use.  
+**transfer eligibility date (TED)**: The month and year at which another person might take up the position. Often equivalent to _tour end date_ and _time of estimated departure_. 
 
 ### References
 - [Acronym list 1](https://www.state.gov/documents/organization/246046.pdf)
