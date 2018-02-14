@@ -15,12 +15,19 @@
 ### Help me select and apply for positions
 |Helping users asking|Role|Release goal|
 |:------|:------|:------|
-|How can I be considered for a position that I want?|Bidders|Later|
-|How do I apply for a position that I want?|Bidders|Later|
-
+|How can I be considered for a position that I want?|Bidders|Soon|
+|How do I apply for a position that I want?|Bidders|Soon|
 
 ### List and market my available positions
 |Helping users asking|Role|Release goal|
 |:------|:------|:------|
-|How do I get my positions listed for bidders
-to apply?
+|How do I get my positions listed for bidders to apply?|AO and Bureau users|Later|
+
+### Tell me what's going on
+|Helping users asking|Role|Release goal|
+|:------|:------|:------|
+|Who are the eligible applicants I can select for a position I have listed?|Bureau user|Soon|
+|How do I find out where a bidder is in the process of consideration for a position?|Bidders and CDOs|Soon|
+|How do I know if I have the job or not?|Bidder|Soon|
+|How do I know if a candidate wants to accept the job or not?|Bureau user|Soon|
+
