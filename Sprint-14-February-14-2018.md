@@ -1,13 +1,11 @@
 On February 14th, 2018, the TalentMAP team met to perform a retrospective of the sprint. The team reviewed I Liked..., I Wish... and What If... items, and moved on to dot voting. Each team was dot-voted on using the process of every participant having 6 votes, where the first vote is 3 dots, second vote is 2 dots, and third vote is 1 dot. The themes are ordered based on the number of votes they received.
 
 ## I liked...
-* SOAP integration - 11
-* Backend Deployment / DOS Integration - 9
-* Autonomous Grooming - 8
-* Historical Data Tracking - 3
-* Good code quality - 2
-* Glossary - 2
-* Shanza! :) - 1
+* SOAP integration - 13
+* IE 11 - 5
+* Mike's PR format - 4
+* Gene's involvement - 4
+
 
 ## I wish...
 * Build server - 17
