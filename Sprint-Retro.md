@@ -38,4 +38,4 @@ Sprint Retros
 
 [[Sprint 13 - January 31st, 2018|Sprint-13-January-31st-2018]]
 
-[[Sprint 14 - Feburary, 2018|Sprint-14-Feburary-14-2018]]
+[[Sprint 14 - Feburary 14th, 2018|Sprint-14-Feburary-14-2018]]
