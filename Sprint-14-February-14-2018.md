@@ -8,17 +8,13 @@ On February 14th, 2018, the TalentMAP team met to perform a retrospective of the
 
 
 ## I wish...
-* Build server - 17
-* Web services are changing - 8
-* Floor Access - 4
-* Complications with backend integrations (ADFS) - 4
-* Where am I? / Catching up - 2
+* Release Candidate Concerns - 9
+* ADFS - 8
+* Deployment and on-prem access - 5
+
 
 ## What if...
-* Accessibility + Usability testing - 11
-* Successful connection with ADFS to view actual data on OpenNet - 7
-* In person interviews with bureau reps - 5
-* Strategy to divide labor with new design help - 4
-* FSI testing - 3
-* Automated browser testing - 3
-* Hard break for CDOs - 1
+* User Profile data - 9
+* Release candidate deployed - 6
+* FSI testing - 6
+* Node Server - 6
