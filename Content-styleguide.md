@@ -49,11 +49,11 @@ In some cases, you won’t be able to avoid using acronyms. If you must use them
 Bureau names are the major exception to this rule. State Department employees often use acronyms to refer to bureaus and the areas they serve. If referring to a bureau in longer blocks of text, always include the acronym.  In UI copy, we place the acronym before the full name, e.g. _(WHA) Bureau of Western Hemispheric Affairs_, to help readers quickly recognize meaningful letter combinations.  
 
 ## Specific words and phrases
-This section addresses specialized words and phrases used within the bidding process and so within TalentMAP. Each bold term shows the accepted form of the word (in terms of spelling, capitalization, and punctuation), with accompanying text describing meaning and usage.
+This section addresses specialized words and phrases used within the bidding process and so within TalentMAP. Each bold term shows the accepted form of the word (in terms of spelling, capitalization, and punctuation), with accompanying text describing meaning and usage. 
 
 As you continue to build out your site, add to this list.
 
-**6/8**: 
+**6/8**: Shorthand for the rule that Foreign Service officers get a **waiver** to serve more than five years continuously in domestic posts, and then another waiver after eight years.     
 
 **assignments officer (AO)**: A State Department responsible for filling positions. 
 
@@ -79,7 +79,7 @@ As you continue to build out your site, add to this list.
 
 **domestic**: Describes locations in the United States. Use only as an adjective: e.g., _domestic post_. 
 
-**fair share**: A mandate that employees serve at a post with a significant _hardship differential_ every seven (or so) years. The State Department periodically readjusts the percentage threshold necessary for a post to count towards a "fair share" position. See _post hardship differential_. 
+**fair share**: A mandate that employees serve at a post with a significant _hardship differential_ every seven (or so) years. The State Department periodically readjusts the percentage threshold necessary for a post to count as a **fair share** position. See _post hardship differential_. 
 
 **Foreign Service Officer (FSO)** Foreign Service Officers are also called _generalists_. There are six career tracks, or _cones_, within the generalist field. 
 
@@ -119,15 +119,17 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 
 **time of estimated arrival (TEA)**: The date on which the bidder might arrive at a new position. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Equivalent to _arrival date_. 
 
-> ❓  For UI copy, such as filters, should we use _start date_? 
-
-**time of estimated departure (TED)**: The date on which an employee physically leaves their current post. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Roughly equivalent to _tour end date_ and _transfer eligibility date_. Do not use.   
+**time of estimated departure (TED)**: The date on which an employee physically leaves their current post. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Roughly equivalent to _tour end date_ and _transfer eligibility date_. Do not use for position description.    
 
 **tour of duty (TOD)**: The duration and R&R schedule of the position. Posts have a standard TOD, but each Position can vary. Optional: shorten to _tour_. See [[all tours of duty]|[https://github.com/18F/State-TalentMAP/wiki/Tour-of-Duty]]. 
 
-**tour end date (TED)**: The month and year during which the current incumbent's tour of duty ends. Equivalent to _time of estimated departure_ and _transfer eligibility date_. 
+**tour end date (TED)**: The month and year during which the current incumbent's tour of duty ends. Equivalent to _time of estimated departure_ and _transfer eligibility date_. Do not use for position description.
 
-**transfer eligibility date (TED)**: The month and year at which another person might take up the position. Often equivalent to _tour end date_ and _time of estimated departure_. 
+**transfer eligibility date (TED)**: The month and year at which another person might take up the position. Often equivalent to _tour end date_ and _time of estimated departure_. If the position is assigned to a bid cycle, use it instead of **projected vacancy date**. 
+
+**waiver**: Permission to set aside a position or career requirement. 
+
+**withdraw**: To remove a bid from consideration for a position _before_ it moves to panel. 
 
 ### References
 - [Acronym list 1](https://www.state.gov/documents/organization/246046.pdf)
