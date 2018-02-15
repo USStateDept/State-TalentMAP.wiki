@@ -55,15 +55,19 @@ As you continue to build out your site, add to this list.
 
 **6/8**: Shorthand for a rule that Foreign Service officers get a **waiver** to serve more than five years continuously in domestic posts, and then another waiver after eight years. [See HR/CDA PDF documentation](https://www.state.gov/documents/organization/136117.pdf).      
 
+### A
 **assignments officer (AO)**: A State Department employee responsible for filling positions. 
 
+### B
 **bidder**: An employee who is applying for a position. 
-
-**cable:** A secure text-based message sent from one State Department office to another.
 
 **bureau:** The organization sponsoring a position. Many bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym. State Department employees often use acronyms to refer to regional bureaus. In UI copy, put the acronym before the full name, eg: _(WHA) Bureau of Western Hemispheric Affairs_.  
 
 > ❓ Should we use the parentheses for bureau acronyms? Eg _(WHA) Bureau of Western Hemispheric Affairs_
+
+### C
+
+**cable:** A secure text-based message sent from one State Department office to another.
 
 **career development officer (CDO)**: An employee responsible for helping others find and successfully bid for appropriate positions for their career goals.
 
@@ -75,31 +79,48 @@ As you continue to build out your site, add to this list.
 
 **curtail**: To voluntarily leave a position before one’s _tour end date_. 
 
+### D
+
 **danger pay**: A salary adjustment to compensate for potential physical jeopardy. 
 
 **decline**: To reject a handshake offer _before_ it goes to panel. 
 
 **domestic**: Describes locations in the United States. Use only as an adjective: e.g., _domestic post_. 
 
+### E
+### F
 **fair share**: A mandate that employees serve at posts with a significant _hardship differential_ before serving at an in-demand post. The State Department periodically readjusts the percentage threshold necessary for a post to count as a **fair share** position. See _post hardship differential_. 
 
 **Foreign Service Officer (FSO)** Foreign Service Officers are also called _generalists_. There are six career tracks, or _cones_, within the generalist field. 
 
 **Foreign Service Specialist (FSS)**: The Foreign Service has 19 professional career tracks that require very specific skills. _Specialists_ stay within one track throughout their career. [Learn more](https://careers.state.gov/work/foreign-service/specialist/career-tracks/) or see [[all the specialities]|[https://github.com/18F/State-TalentMAP/wiki/Cone#specialist-cones]]
 
+### G
 **generalist**: See _Foreign Service Officer_. Also used as an adjective: e.g., _generalist career track_. 
-
-**incumbent**: The employee currently holding the position.
 
 **grade**: The candidate’s expected seniority level for a position. (Find a full listing of grade levels, along with requirements to attain those grades, here.)
 
+
+### H
 **handshake**: A tentative offer of a position granted by an AO. Handshakes are confirmed at panel. One bidder may have multiple handshakes per bidding cycle, but can only accept one. 
 
 **hardship**: A dangerous condition not present in Washington, DC. Hardships can include: political violence, poor medical care, and high local crime rates. 
 
 **Home Leave**: Mandatory time spent in the United States between foreign posts. 
 
-**language requirement**: The spoken or written fluency languages other than English needed for a position. See [[a list of all languages]|[https://github.com/18F/State-TalentMAP/wiki/Language]] tracked by the department.
+### I
+**incumbent**: The employee currently holding the position.
+
+### J
+### K
+### L
+
+**language**: Shorthand for _language requirement_. The spoken or written fluency languages other than English needed for a position. See [[a list of State Department languages]|[https://github.com/18F/State-TalentMAP/wiki/Language]] tracked by the department.
+
+### M
+### N
+### O
+### P
 
 **panel**: An in-person meeting of CDOs, AOs, and bureau representatives to decide who will get the position. 
 
@@ -109,10 +130,13 @@ post hardship differential: A salary award compensating for dangerous conditions
 
 pull back: To retract a bid from consideration before it moves to panel. Avoid. Instead, use **withdraw**. 
 
+### Q
+### R
 **R&R**: The often-used acronym for _Rest & Recuperation_, paid vacation travel granted to certain posts. The _R&R location_, or _R&R point_, is typically a relatively luxurious major city relatively near the post. For example, the R&R point for Phnom Penh, Cambodia is Sydney, Australia. Alternatively, the employee may choose to take R&R in the United States.
 
 > ❓ Should we recommend an exception to the acronym rule and use _R&R_ instead of the whole word?  
 
+### S
 **service needs assignment** 
 
 **skill code**: A four-digit numeric code associated with a position's functional duties. Colloquially, _skill code_ also refers to the descriptive title associated with that code. In UI copy, always include both the four-digit code and the text description: e.g., _4400 Public Diplomacy_. Skill code list [here](https://fam.state.gov/fam/03fah01/03fah012620.html#X2623_3) or on [[our wiki]|[https://github.com/18F/State-TalentMAP/wiki/Skill-Code]]. 
@@ -121,6 +145,7 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 
 **specialist**: See _Foreign Service Specialist_. Also used as an adjective: e.g. _specialist career track_.  
 
+### T
 **time of estimated arrival (TEA)**: The date on which the bidder might arrive at a new position. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Equivalent to _arrival date_. 
 
 **time of estimated departure (TED)**: The date on which an employee physically leaves their current post. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Roughly equivalent to _tour end date_ and _transfer eligibility date_. Do not use for position description.    
@@ -131,9 +156,16 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 
 **transfer eligibility date (TED)**: The month and year at which another person might take up the position. Often equivalent to _tour end date_ and _time of estimated departure_. If the position is assigned to a bid cycle, use it instead of **projected vacancy date**. 
 
+### U
+### V
+### W
 **waiver**: Permission to set aside a position or career requirement. 
 
 **withdraw**: To remove a bid from consideration for a position _before_ it moves to panel. 
+
+### X
+### Y
+### Z
 
 ### References
 - [Foreign Service Assignment Notebook: What do I do now?](https://www.state.gov/documents/organization/258710.pdf) (PDF)
