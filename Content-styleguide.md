@@ -53,21 +53,23 @@ This section addresses specialized words and phrases used within the bidding pro
 
 As you continue to build out your site, add to this list.
 
-**6/8**: Shorthand for the rule that Foreign Service officers get a **waiver** to serve more than five years continuously in domestic posts, and then another waiver after eight years.     
+**6/8**: Shorthand for a rule that Foreign Service officers get a **waiver** to serve more than five years continuously in domestic posts, and then another waiver after eight years. [See HR/CDA PDF documentation](https://www.state.gov/documents/organization/136117.pdf).      
 
-**assignments officer (AO)**: A State Department responsible for filling positions. 
+**assignments officer (AO)**: A State Department employee responsible for filling positions. 
 
 **bidder**: An employee who is applying for a position. 
 
-**cable:** A secure text-based message sent from one State department location to another.
+**cable:** A secure text-based message sent from one State Department office to another.
 
-**bureau:** The organization sponsoring a position. Most bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym -- State Department employees often use acronyms to refer to regional bureaus. In UI copy, put the acronym before the full name, eg: _(WHA) Bureau of Western Hemispheric Affairs_.  
+**bureau:** The organization sponsoring a position. Many bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym. State Department employees often use acronyms to refer to regional bureaus. In UI copy, put the acronym before the full name, eg: _(WHA) Bureau of Western Hemispheric Affairs_.  
+
+> ❓ Should we use the parentheses for bureau acronyms? Eg _(WHA) Bureau of Western Hemispheric Affairs_
 
 **career development officer (CDO)**: An employee responsible for helping others find and successfully bid for appropriate positions for their career goals.
 
 **career track**: A chosen professional competency. [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/). Sometimes synonymous with _cone_, but not always. 
 
-**cone**: A cone is a colloquial synonym for a generalist or specialist functional field. Bids can be _in cone_ (for a position whose skill code belongs to the bidders' specialization) or _out of cone._ Each cone has multiple associated skill codes. See [[all the cones]|[https://github.com/18F/State-TalentMAP/wiki/Cone]].
+**cone**: A cone is a colloquial synonym for a generalist or specialist functional field. Bids can be _in cone_ (for a position whose skill code belongs to the bidders' specialization) or _out of cone._ Each cone has multiple associated skill codes. See [[all the cones]|[https://github.com/18F/State-TalentMAP/wiki/Cone]]. Avoid using for UI copy. 
 
 **Cost of living allowance (COLA)**: A salary increase to reimburse employees for prices at a foreign post that are higher than same costs in Washington, DC. The specific value of the allowance changes based on local prices. COLA is a colloquial shorthand for what is officially known as _post allowance_. [Learn more about how post allowances are calculated](https://aoprals.state.gov/content.asp?content_id=156&menu_id=75). 
 
@@ -75,11 +77,11 @@ As you continue to build out your site, add to this list.
 
 **danger pay**: A salary adjustment to compensate for potential physical jeopardy. 
 
-**decline**: To reject a handshake offer _before_ panelling. 
+**decline**: To reject a handshake offer _before_ it goes to panel. 
 
 **domestic**: Describes locations in the United States. Use only as an adjective: e.g., _domestic post_. 
 
-**fair share**: A mandate that employees serve at a post with a significant _hardship differential_ every seven (or so) years. The State Department periodically readjusts the percentage threshold necessary for a post to count as a **fair share** position. See _post hardship differential_. 
+**fair share**: A mandate that employees serve at posts with a significant _hardship differential_ before serving at an in-demand post. The State Department periodically readjusts the percentage threshold necessary for a post to count as a **fair share** position. See _post hardship differential_. 
 
 **Foreign Service Officer (FSO)** Foreign Service Officers are also called _generalists_. There are six career tracks, or _cones_, within the generalist field. 
 
@@ -111,6 +113,8 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 
 > ❓ Should we recommend an exception to the acronym rule and use _R&R_ instead of the whole word?  
 
+**service needs assignment** 
+
 **skill code**: A four-digit numeric code associated with a position's functional duties. Colloquially, _skill code_ also refers to the descriptive title associated with that code. In UI copy, always include both the four-digit code and the text description: e.g., _4400 Public Diplomacy_. Skill code list [here](https://fam.state.gov/fam/03fah01/03fah012620.html#X2623_3) or on [[our wiki]|[https://github.com/18F/State-TalentMAP/wiki/Skill-Code]]. 
 
 > ❓  For UI copy, how should we format the code + text combination? 
@@ -132,5 +136,6 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 **withdraw**: To remove a bid from consideration for a position _before_ it moves to panel. 
 
 ### References
-- [Acronym list 1](https://www.state.gov/documents/organization/246046.pdf)
-- [Acronym list 2](https://www.state.gov/documents/organization/122125.pdf)
+- [Foreign Service Assignment Notebook: What do I do now?](https://www.state.gov/documents/organization/258710.pdf) (PDF)
+- [Acronym list 1](https://www.state.gov/documents/organization/246046.pdf) (PDF)
+- [Acronym list 2](https://www.state.gov/documents/organization/122125.pdf) (PDF)
