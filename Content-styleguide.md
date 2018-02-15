@@ -73,6 +73,10 @@ As you continue to build out your site, add to this list.
 
 **career track**: A chosen professional competency. [Learn more](https://careers.state.gov/work/foreign-service/officer/career-tracks/). Sometimes synonymous with _cone_, but not always. 
 
+_clearance_: Shorthand. A medical authorization required for employees and their families to take foreign posts. Must be completed before _time of estimated arrival_. Official term: _medical clearance_. 
+
+> ❓ Should we use _clearance_ or _medical clearance_ in the UI copy? 
+
 **cone**: A cone is a colloquial synonym for a generalist or specialist functional field. Bids can be _in cone_ (for a position whose skill code belongs to the bidders' specialization) or _out of cone._ Each cone has multiple associated skill codes. See [[all the cones]|[https://github.com/18F/State-TalentMAP/wiki/Cone]]. Avoid using for UI copy. 
 
 **Cost of living allowance (COLA)**: A salary increase to reimburse employees for prices at a foreign post that are higher than same costs in Washington, DC. The specific value of the allowance changes based on local prices. COLA is a colloquial shorthand for what is officially known as _post allowance_. [Learn more about how post allowances are calculated](https://aoprals.state.gov/content.asp?content_id=156&menu_id=75). 
@@ -100,7 +104,6 @@ As you continue to build out your site, add to this list.
 
 **grade**: The candidate’s expected seniority level for a position. (Find a full listing of grade levels, along with requirements to attain those grades, here.)
 
-
 ### H
 **handshake**: A tentative offer of a position granted by an AO. Handshakes are confirmed at panel. One bidder may have multiple handshakes per bidding cycle, but can only accept one. 
 
@@ -121,7 +124,6 @@ As you continue to build out your site, add to this list.
 ### N
 ### O
 ### P
-
 **panel**: An in-person meeting of CDOs, AOs, and bureau representatives to decide who will get the position. 
 
 **post**: The geographic location of the position. Also, the local organization within a bureau that oversees the position. See [[a list of all the posts]|[https://github.com/18F/State-TalentMAP/wiki/Posts]]
