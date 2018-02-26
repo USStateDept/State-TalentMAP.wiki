@@ -11,7 +11,7 @@
 |:------|:------|:------|
 |Can you confirm I am who I say I am?|Bidders, Career Development Officers (CDOs), Bureau Users,Assignment Officers (AOs)|Now|
 |Will you remember my attributes and preferences?|Same|Now|
-|Can you structure my professional history into a glanceable form?|Bidders|Now|
+|Can you structure my professional history into a glanceable form?|Bidders|Soon|
 
 ## 🗺 Help me select and apply for positions
 |Helping users asking|Role|Release goal|
