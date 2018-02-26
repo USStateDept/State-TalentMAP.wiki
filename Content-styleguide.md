@@ -87,6 +87,8 @@ _clearance_: Shorthand. A medical authorization required for employees and their
 
 **danger pay**: A salary adjustment to compensate for potential physical jeopardy. 
 
+> ❓ `Danger Pay` or `danger pay`? State Department [documentation](https://aoprals.state.gov/content.asp?content_id=205&menu_id=75) uses both. 
+
 **decline**: To reject a handshake offer _before_ it goes to panel. 
 
 **domestic**: Describes locations in the United States. Use only as an adjective: e.g., _domestic post_. 
@@ -128,7 +130,7 @@ _clearance_: Shorthand. A medical authorization required for employees and their
 
 **post**: The geographic location of the position. Also, the local organization within a bureau that oversees the position. See [[a list of all the posts]|[https://github.com/18F/State-TalentMAP/wiki/Posts]]
 
-post hardship differential: A salary award compensating for dangerous conditions at the post, calculated as a percentage of salary: 5, 10, 15, 20, 25, 30 or 35 percent. Avoid. Instead, shorten to **hardship differential**. 
+post hardship differential: A salary award compensating for dangerous conditions at the post, calculated as a percentage of salary: 5, 10, 15, 20, 25, 30 or 35 percent. 
 
 pull back: To retract a bid from consideration before it moves to panel. Avoid. Instead, use **withdraw**. 
 
@@ -150,13 +152,13 @@ pull back: To retract a bid from consideration before it moves to panel. Avoid. 
 ### T
 **time of estimated arrival (TEA)**: The date on which the bidder might arrive at a new position. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Equivalent to _arrival date_. 
 
-**time of estimated departure (TED)**: The date on which an employee physically leaves their current post. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Roughly equivalent to _tour end date_ and _transfer eligibility date_. Do not use for position description.    
+**time of estimated departure (TED)**: The date on which an employee physically leaves their current post. Subject to change based on local circumstances and not visible within TalentMAP or FSBid. Roughly equivalent to _tour end date_ and _transfer eligibility date_. Do not use within position description.    
 
 **tour of duty (TOD)**: The duration and R&R schedule of the position. Posts have a standard TOD, but each Position can vary. Optional: shorten to _tour_. See [[all tours of duty]|[https://github.com/18F/State-TalentMAP/wiki/Tour-of-Duty]]. 
 
 **tour end date (TED)**: The month and year during which the current incumbent's tour of duty ends. Equivalent to _time of estimated departure_ and _transfer eligibility date_. Do not use for position description.
 
-**transfer eligibility date (TED)**: The month and year at which another person might take up the position. Often equivalent to _tour end date_ and _time of estimated departure_. If the position is assigned to a bid cycle, use it instead of **projected vacancy date**. 
+**transfer eligibility date (TED)**: The preferred term in TalentMAP to describe the month and year at which another person might take up the incumbent's position. Often equivalent to _tour end date_ and _time of estimated departure_. If the position is assigned to a bid cycle, use it instead of **projected vacancy date**. 
 
 ### U
 ### V
