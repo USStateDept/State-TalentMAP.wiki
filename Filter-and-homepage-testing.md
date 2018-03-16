@@ -1,6 +1,6 @@
 - [What we did](#what-we-did)
-- Action items
-- What we learned 
+- [Action items](#action-items)
+- [What we learned](#what-we-learned) 
 
 ***
 
