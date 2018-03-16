@@ -1,3 +1,9 @@
+- [What we did](#what-we-did)
+- Action items
+- What we learned 
+
+***
+
 # What we did
 The filters currently in place are a product of
 - what’s in the database 
