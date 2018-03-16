@@ -4,10 +4,10 @@ The filters currently in place are a product of
 - what product stakeholders know from experience are the most useful pieces of information for State department employees to search on when looking for jobs
 - what prior research has told us we need to prioritize
 
-# Learning goals
+## Learning goals
 We wanted to test the accuracy and usefulness of the filters with a broader swath of potential users. We also wanted to see how people reacted to content on the homepage after they’ve signed in.
 
-# Participants
+## Participants
 Over the course of three hours on March 15, 2018, Aileen, Cydney and Ryan met with four potential State department bidders to get feedback and impressions on the TalentMap filters as they’re currently designed. All four participants were State department employees and were a mix of specialists and generalists. Robin recruited the participants through her office networks. 
 
 # Action items
