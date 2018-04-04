@@ -69,7 +69,7 @@ Takeaways
 ##  What we learned - Language
 Everyone found this clear and easy to understand.
 Takeaways
-"	Spell out all language.
+"	Spell out all language (ex. Chinese-Ma should be Chinese-Mandarin).
 ##  What we learned - Post differential
 Everyone thought this was clear and easy to understand.
 ##  What we learned - Danger pay
