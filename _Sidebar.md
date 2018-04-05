@@ -26,4 +26,5 @@ Design
 * [[Assignment Officer User Research |Assignment Offcicer User Research]]
 
 Technical Documentation
+* [[Permissions|Permissions]]
 * [[Deployment Guide|Deployment-Guide]]
