@@ -19,3 +19,14 @@
 ### API
 
 ### UI
+
+#### Environment Variables
+
+The UI application requires the configuration of a multiple environment variables.  These variables include:
+
+* PUBLIC_URL - the root directory under which the application runs
+* STATIC_PATH - the path to static assets - css, js, images, etc
+* SAML configuration - necessary configuration to connect to SAML-based authentication
+* Proxies - proxy HTTP routes for external services
+
+An updated, running list is available [here](https://github.com/18F/State-TalentMAP/blob/dev/EXAMPLE_setup_environment.sh)
