@@ -48,6 +48,10 @@ In some cases, you won’t be able to avoid using acronyms. If you must use them
 
 Bureau names are the major exception to this rule. State Department employees often use acronyms to refer to bureaus and the areas they serve. If referring to a bureau in longer blocks of text, always include the acronym.  In UI copy, we place the acronym before the full name, e.g. _(WHA) Bureau of Western Hemispheric Affairs_, to help readers quickly recognize meaningful letter combinations.  
 
+## Exceptions
+
+There is content on the site that is not representative of this style guide’s recommendations. Data coming into the site from DOS, seen in various places, cannot be formatted to match recommended styles. This data is seen within the search filters, on the homepage and favorites cards, and in the search results. Examples of this content includes, Skill code data is represented in all caps, Tour of Duty data yields unpredictable spacing between characters, and Language content is not always clearly spelled out.
+
 ## Specific words and phrases
 This section addresses specialized words and phrases used within the bidding process and so within TalentMAP. Each bold term shows the accepted form of the word (in terms of spelling, capitalization, and punctuation), with accompanying text describing meaning and usage. 
 
