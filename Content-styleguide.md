@@ -21,13 +21,13 @@ Consistent capitalization is key to building trust with your users. How you choo
 
 We recommend the following capitalization guidelines:
 
-* Use title case for 
+* Use title case for: 
   * The names of racial, linguistic, tribal, religious, and national groupings of people
   * Page titles, h1s, chart headings, and buttons
   * State Department specific nouns such position titles and skill code descriptions
-* Do not capitalize
-  *  Official titles unless they precede a name.
-  *  The specific words _federal_ or _government_. 
+* Do not capitalize"
+  *  Official titles unless they precede a name
+  *  The specific words _federal_ or _government_ 
   *  “The” before a proper noun (for example: _the U.S. Department of State_), unless starting a sentence
 * Use sentence case for other titles, headings, and subheadings (h2-h4).
 
@@ -66,11 +66,13 @@ As you continue to build out your site, add to this list.
 **assignments officer (AO)**: A State Department employee responsible for filling positions. 
 
 ### B
+**bid**: An application for a position. 
+
 **bidder**: An employee who is applying for a position. 
 
-**bureau:** The organization sponsoring a position. Many bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym. State Department employees often use acronyms to refer to regional bureaus. In UI copy, put the acronym before the full name, eg: _(WHA) Bureau of Western Hemispheric Affairs_.  
+*bid cycle**: The period of time in which a position is open for applications. Positions at different seniority levels have different bid cycles. Mid-career employees follow either a summer (typically open in winter) or winter (typically open in spring) cycle. The seasonal cycles are named for when positions within them are likely to be open. Other mid-career cycles include details and priority needs. At any given time, only one bid cycle per seniority level is open. Bureaus decide what positions to add to each bid cycle. At the close of a cycle, unfilled positions may be merged into the next one.  
 
-> ❓ Should we use the parentheses for bureau acronyms? Eg _(WHA) Bureau of Western Hemispheric Affairs_
+**bureau:** The organization sponsoring a position. Many bureaus oversee regional areas, such as Western Europe. Others, such as the Bureau of Consular Affairs, oversee functional groups. If referring to a regional bureau, include the acronym. State Department employees often use acronyms to refer to regional bureaus. In UI copy, put the acronym before the full name, eg: _Bureau of Western Hemispheric Affairs (WHA)_.  
 
 ### C
 
