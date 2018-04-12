@@ -14,6 +14,26 @@
 
 ### UI
 
+#### Apache
+ProxyPass is used to relay requests from Apache to the Node application running in the background.  Below is a sample configuration.
+```
+<VirtualHost *:80>
+ ServerName www.application-server.gov
+ DocumentRoot /var/www/html
+ ProxyRequests Off
+
+ <Proxy *>
+  Order deny,allow
+  Allow from all
+ </Proxy>
+
+ <Location /talentmap/>
+  ProxyPass http://localhost:3000/talentmap/
+  ProxyPassReverse http://localhost:3000/talentmap/
+ </Location>
+</VirtualHost>
+```
+
 ## Application Configuration
 
 ### API
