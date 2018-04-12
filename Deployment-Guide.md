@@ -8,12 +8,6 @@
 
 ### Application Server
 
-## Application Deployment
-
-### API
-
-### UI
-
 #### Apache
 ProxyPass is used to relay requests from Apache to the Node application running in the background.  Below is a sample configuration.
 ```
@@ -33,6 +27,12 @@ ProxyPass is used to relay requests from Apache to the Node application running 
  </Location>
 </VirtualHost>
 ```
+
+## Application Deployment
+
+### API
+
+### UI
 
 ## Application Configuration
 
