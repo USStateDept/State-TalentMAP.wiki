@@ -21,12 +21,15 @@ Consistent capitalization is key to building trust with your users. How you choo
 
 We recommend the following capitalization guidelines:
 
-* Use title case for page titles, h1s, and chart headings.
+* Use title case for 
+  * The names of racial, linguistic, tribal, religious, and national groupings of people
+  * Page titles, h1s, chart headings, and buttons
+  * State Department specific nouns such position titles and skill code descriptions
+* Do not capitalize
+  *  Official titles unless they precede a name.
+  *  The specific words _federal_ or _government_. 
+  *  “The” before a proper noun (for example: _the U.S. Department of State_), unless starting a sentence
 * Use sentence case for other titles, headings, and subheadings (h2-h4).
-* Unless starting a sentence, do not capitalize “the” before a proper noun (for example: _the U.S. Department of State_).
-* Do not capitalize official titles unless they precede a name.
-* Capitalize the names of racial, linguistic, tribal, religious, and national groupings of people.
-* Do not capitalize _federal_ or _government_. 
 
 See the _Specific words and phrases_ section for additional capitalization guidelines.
 
