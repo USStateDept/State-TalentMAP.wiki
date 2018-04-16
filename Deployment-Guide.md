@@ -6,7 +6,73 @@
 
 ### Database Server
 
+The database must be Postgres 9.6+
+
+If the database is running on a separate machine from the application server, the following actions are necessary to allow the application server to connect to the database:
+- Update `pg_hba.conf` to allow md5 authentication from the API server
+- Update `postgresql.conf` configuration to allow access via your desired port from the API server
+- (SELinux) Allow your desired port access via the firewall
+  - `firewall-cmd --zone=public --add-port=PORT/tcp --permanent`
+  - `firewall-cmd --reload`
+
 ### Application Server
+
+#### (SELinux) Open Ports
+
+If you are using an SELinux distribution, you must open ports you wish to listen on in the firewall. For each port, perform the following:
+  - `firewall-cmd --zone=public --add-port=PORT/tcp --permanent`
+  - `firewall-cmd --reload`
+
+#### API Software Requirements
+The following software is required to run the API layer on an application server
+- Apache
+  - mod_wsgi
+- xmlsec1
+- Python 3.6+
+  - For SSL support
+    - Ensure OS has SSL development packages (e.g. `openssl-devel` for RHEL)
+    - Compile Python with `configure --enable-shared`
+
+#### Create Virtual Environment
+
+To install virtualenv, simply execute the following command:
+```
+pip install virtualenv
+```
+
+After virtualenv has been successfully installed, we can now make a virtual environment for the project. It can be located anywhere on the system, but it is generally recommended to place it alongside the project code for ease of location.
+
+###### Locating Python 3.6
+First, we need to determine the location of our Python 3.6 installation. Execute the following command to determine the location of the python executable. (If the shell command `python` is already aliased to Python 3.6, you can skip this step)
+
+```
+which python3.6
+```
+
+If python 3.6 is properly installed, this will return a path to the executable.
+
+###### Creating the environment
+The following command will create a virtual environment:
+```
+virtualenv -p <path to python 3.6> <desired location of the virtual environment>
+```
+
+If the `python` alias points to python 3.6, then the `-p` argument is optional. Examples:
+
+```
+virtualenv -p /usr/bin/python3.6 ~/Projects/talentmap-env
+
+virtualenv ~/Projects/talentmap-env
+```
+
+###### Activating the Environment
+To activate the environment in your terminal, execute the following command:
+```
+source ~/Projects/talentmap-env/bin/activate
+```
+
+If successful, the terminal prompt change to denote the active environment. To deactivate the environment, use the command `deactivate`.
+
 
 #### Apache
 ProxyPass is used to relay requests from Apache to the Node application running in the background.  Below is a sample configuration.
@@ -32,11 +98,41 @@ ProxyPass is used to relay requests from Apache to the Node application running 
 
 ### API
 
+To install a new or updated set of code, perform the following tasks.
+
+##### Activate Environment
+
+To activate your environment, perform the following steps:
+- `source /path/to/virtualenv/bin/activate/`
+- `source setup_environment.sh`
+
+##### Update dependencies
+
+Execute `pip install -r requirements.txt` to install any new dependencies. This requires internet access; if that is unavailable, you will need to install the new dependencies from a tar or zip file directly into the virtual environment site-packages.
+
+##### Perform migrations
+
+Execute `python manage.py migrate` to perform database migrations
+
+##### (Optional) Clear Database
+
+If you are in a development or testing environment, you may wish to empty your database. To do this, execute `python manage.py flush`
+
+##### Create base permissions
+
+Create base permissions using `python manage.py create_base_permissions`
+
+##### Restart HTTPD
+
+If you are deployed via Apache, restart the HTTPD service
+
 ### UI
 
 ## Application Configuration
 
 ### API
+
+The API layer requires the configuration of multiple environment variables; this list is extensive and includes support for SAML based SSO, logging, and more. Please consult the [full list](https://github.com/18F/State-TalentMAP-API/blob/dev/EXAMPLE_setup_environment.sh)
 
 ### UI
 
