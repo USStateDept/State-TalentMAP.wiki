@@ -15,8 +15,8 @@ This application is still in development, as such, group names and permission st
 |post_editors_XXX | User with permission to edit post with database id XXX | Can edit capsule descriptions for positions located at post with id XXX |
 
 ## Delegating Permissions		
-To grant a user permissions, the user must be in an appropriate permission group themselves; generally, `superuser` or `bureau_ao`. Then, they can access the API's permissions endpoints to manage permissions		
-Addiontally, with Dev-2/RC-1; users with physical access to the application server can run the management command `create_rc1_superuser <EMAIL>` to give the user with the specified email address `superuser` permissions		
+To grant a user permissions, the user must be a member of the group `superuser`. Then, they can access the API's permissions endpoints to manage permissions		
+Addiontally, users with physical access to the application server can run the management command `modify_group {add|remove} <EMAIL> <groupname>` to add or remove a user with the specified e-mail address from the specified group. (NOTE: When using ADFS, the user must have accessed the site at least once to ensure their user account has been created)		
 		
 |Method	| Endpoint |	Description |
 |-------|----------|----------------|
