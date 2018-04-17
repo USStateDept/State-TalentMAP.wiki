@@ -16,20 +16,22 @@ TalentMAP should sound like the people working at the Department of State:
 
 The tone you choose for a certain type of content should reflect your user’s emotional state at the time they’re accessing that content. For example, the tone of error messaging should be more serious and helpful than the tone of landing-page copy. For more on choosing appropriate tones, please refer to the [18F Content Guide](https://content-guide.18f.gov/voice-and-tone/).
 
-## Capitalization
+## Capitalization*
 Consistent capitalization is key to building trust with your users. How you choose to capitalize also impacts how your users perceive your organization; title-case capitalization is viewed as more formal, while sentence-case capitalization is often viewed as more approachable and welcoming. 
 
 We recommend the following capitalization guidelines:
 
 * Use title case for: 
   * The names of racial, linguistic, tribal, religious, and national groupings of people
-  * Page titles, h1s, chart headings, and buttons
+  * All titles including page titles and titles of sub-sections within a page, h1s, h2s, chart headings, and buttons
   * State Department specific nouns such position titles and skill code descriptions
 * Do not capitalize"
   *  Official titles unless they precede a name
   *  The specific words _federal_ or _government_ 
   *  “The” before a proper noun (for example: _the U.S. Department of State_), unless starting a sentence
-* Use sentence case for other titles, headings, and subheadings (h2-h4).
+* Use sentence case for other headings and subheadings (h3-h4).
+
+_*Updated 4/17/2018_
 
 See the _Specific words and phrases_ section for additional capitalization guidelines.
 
