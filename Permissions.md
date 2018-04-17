@@ -6,12 +6,12 @@ This application is still in development, as such, group names and permission st
 
 |Group Name | Description | Permitted Actions |
 |-----------|------------|-------------------|
-|superuser | (Dev-2/RC-1 only) Superuser account | All actions |
+|superuser | Superuser account | All actions; Add users to groups |
 |bidcycle_admin | The administrator for all bidcycles |	Create and Edit BidCycles; Add and remove positions from bidcycles |
 |feedback_editors | Users who can access the administrative portion of the feedback mechanism | View, Delete, and export user feedback |
 |glossary_editors | Users who can access the glossary editing features | View, Create, and Edit glossary items |
 |bureau_ao | Users who have been defined as a bureau ao | No special permissions - this role comes with a specific bureau role |
-|bureau_ao_XXXXXX | Bureau AO for Bureau with org code XXXXXX | Can specify permissions owned by the bureau as service needs, add users as post_editors |
+|bureau_ao_XXXXXX | Bureau AO for Bureau with org code XXXXXX | Can specify permissions owned by the bureau as service needs |
 |post_editors_XXX | User with permission to edit post with database id XXX | Can edit capsule descriptions for positions located at post with id XXX |
 
 ## Delegating Permissions		
