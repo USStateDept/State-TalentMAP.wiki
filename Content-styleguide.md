@@ -25,7 +25,7 @@ We recommend the following capitalization guidelines:
   * The names of racial, linguistic, tribal, religious, and national groupings of people
   * All titles including page titles and titles of sub-sections within a page, h1s, h2s, chart headings, and buttons
   * State Department specific nouns such position titles and skill code descriptions
-* Do not capitalize"
+* Do not capitalize:
   *  Official titles unless they precede a name
   *  The specific words _federal_ or _government_ 
   *  “The” before a proper noun (for example: _the U.S. Department of State_), unless starting a sentence
