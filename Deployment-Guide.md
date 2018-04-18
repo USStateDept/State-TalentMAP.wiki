@@ -86,9 +86,7 @@ Listen 8000
   SSLCertificateFile /path/to/cert.cer
   SSLCertificateKeyFile /path/to/key.key
  
-  Alias /static /var/www/talentmap/api/talentmap_api/static
-# Alias /static /var/www/talentmap/api/talentmap_api/static
- 
+  Alias /static /var/www/talentmap/api/talentmap_api/static 
  
   <Directory /var/www/talentmap/api/talentmap_api/static>
     Require all granted
