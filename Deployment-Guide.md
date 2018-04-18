@@ -73,7 +73,40 @@ source ~/Projects/talentmap-env/bin/activate
 
 If successful, the terminal prompt change to denote the active environment. To deactivate the environment, use the command `deactivate`.
 
+#### Apache (API)
 
+The following is an example of an API virtual host using wsgi
+```
+Listen 8000
+<VirtualHost *:8000>
+  ServerName XXX.XXX.XXX
+ 
+  SSLEngine on
+  SSLProtocol all +TLSv1.2
+  SSLCertificateFile /path/to/cert.cer
+  SSLCertificateKeyFile /path/to/key.key
+ 
+  Alias /static /var/www/talentmap/api/talentmap_api/static
+# Alias /static /var/www/talentmap/api/talentmap_api/static
+ 
+ 
+  <Directory /var/www/talentmap/api/talentmap_api/static>
+    Require all granted
+  </Directory>
+ 
+  <Directory /var/www/talentmap/api/talentmap_api>
+    <Files wsgi.py>
+      Require all granted
+    </Files>
+  </Directory>
+ 
+  WSGIDaemonProcess talentmap_api python-path=/var/www/talentmap/api/talentmap_api python-home=/var/www/venv
+  WSGIProcessGroup talentmap_api
+  WSGIScriptAlias / /var/www/talentmap/api/talentmap_api/wsgi.py
+  WSGIPassAuthorization On
+ 
+</VirtualHost>
+```
 #### Apache
 ProxyPass is used to relay requests from Apache to the Node application running in the background.  Below is a sample configuration.
 ```
