@@ -196,3 +196,7 @@ The UI application requires the configuration of a multiple environment variable
 An updated, running list is available [here](https://github.com/18F/State-TalentMAP/blob/dev/EXAMPLE_setup_environment.sh)
 
 # Post-deployment checks
+
+### API
+
+Ensure the API is accessible via the configured URL, and that data is returned when hitting an endpoint (such as `/api/v1/position/`)
