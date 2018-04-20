@@ -190,3 +190,5 @@ The UI application requires the configuration of a multiple environment variable
 * Proxies - proxy HTTP routes for external services
 
 An updated, running list is available [here](https://github.com/18F/State-TalentMAP/blob/dev/EXAMPLE_setup_environment.sh)
+
+# Post-deployment checks
