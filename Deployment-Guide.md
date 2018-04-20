@@ -166,6 +166,10 @@ If you are deployed via Apache, restart the HTTPD service
 #### Environment Variables
 The API layer requires the configuration of multiple environment variables; this list is extensive and includes support for SAML based SSO, logging, and more. Please consult the [full list](https://github.com/18F/State-TalentMAP-API/blob/dev/EXAMPLE_setup_environment.sh)
 
+#### Logging
+
+Please ensure the directory specified as the logging directory in `setup_environment.sh` has appropriate permissions for the apache user.
+
 #### Recurring Synchronization of Data
 
 Data can be pulled from SOAP web services described by the WSDL specified in `setup_environment.sh`. To automate this synchronization, use the following script with a cron job:
