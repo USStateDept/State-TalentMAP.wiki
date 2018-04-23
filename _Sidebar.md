@@ -11,8 +11,8 @@
 
 #### Design
 * [[Design Principles|Design-Principles]]
-* [[Research Strategy|Research-Strategy]]
 * [[Content Styleguide|Content-styleguide]]
+* [[Design Styleguide|Design-Styleguide]]
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
 * [[Information Architecture]]
 * User Profiles
@@ -23,6 +23,7 @@
   * [[TalentMAP Branding|TalentMAP Branding Design]]
 
 #### Research
+* [[Research Strategy|Research-Strategy]]
 * [[Bidder User Research|Bidder-User-Research]]
 * [[Career Development Officer User Research|Career-Development-Officer-(CDO)-User-Research]]
 * [[Assignment Officer User Research |Assignment Offcicer User Research]]
