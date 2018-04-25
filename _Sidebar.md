@@ -8,6 +8,7 @@
 #### Development
 * [[Development Flow|Development_Flow]]
 * [[QASP]]
+* [[Defects-Policy-(Draft)]]
 
 #### Design
 * [[Design Principles|Design-Principles]]
