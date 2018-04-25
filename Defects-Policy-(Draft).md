@@ -11,6 +11,9 @@ Method: via github issues
 Naming Convention
 
 Defect content requirements
+
+Labeling conventions
+
 ## <a name="bug">Bug or small fix report template</a>
 
 Before opening a new bug issue, please make sure it has not already been reported. In addition, please ask if the latest code has been deployed. It's possible that the bug you are seeing is fixed in the code, but hasn't been deployed yet.
