@@ -3,7 +3,7 @@
 |:------|:------|:------|:------|
 |1 - Not really, easy workarounds exist|Not a Showstopper|Not a Showstopper|Not a Showstopper|
 |2 - Somewhat, workarounds with some complications exist|Not a Showstopper|Not a Showstopper|Not a Showstopper |
-|3 - Completely prevents research or curation from being accomplished or causes user to abort|Not a Showstopper |**Showstopper**|**Showstopper**|
+|3 - Completely prevents research or curation from being accomplished or causes user to abort, with no user workarounds|Not a Showstopper |**Showstopper**|**Showstopper**|
 
 ## Defects Submission
 Method: via github issues
