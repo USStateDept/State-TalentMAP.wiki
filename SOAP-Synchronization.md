@@ -66,6 +66,13 @@ If data is not synchronizing properly, you should attempt the following:
 - Check with the SOAP service provider that the IP of the machine is whitelisted
 - Check with the SOAP service provider that your requests are valid
 
+#### Transformations
+
+Standard data transformations:
+- Incoming boolean values are converted to python booleans
+- Dates are converted to standard ISO format and UTC timezone
+- Extra spaces are stripped from strings
+
 #### Data Mapping
 
 Please find below a list of mappings from SOAP XML responses to TalentMAP data models. You can find these mappings, and any extra ETL processes, by checking [the source](https://github.com/18F/State-TalentMAP-API/blob/dev/talentmap_api/integrations/synchronization_helpers.py). The mappings are broken up by RequestName, which delineates the data provided by the webservice.
