@@ -12,7 +12,7 @@ Labeling convention
 * Defect
 
 Assignees (at a minimum)
-* Vendor Tech lead (@nburgwyn)
+* Vendor Tech lead (@burgwyn)
 * 18F Tech lead (@amirbey)
 * 18F Product lead (@wongperson)
 
