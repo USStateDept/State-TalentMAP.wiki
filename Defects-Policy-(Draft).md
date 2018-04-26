@@ -14,7 +14,7 @@ Labeling convention
 Assignees (at a minimum)
 * Vendor Tech lead (@nburgwyn)
 * 18F Tech lead (@amirbey)
-* 18F Product lead (@thewongperson)
+* 18F Product lead (@wongperson)
 
 ## <a name="bug">Bug or small fix report content template</a>
 
