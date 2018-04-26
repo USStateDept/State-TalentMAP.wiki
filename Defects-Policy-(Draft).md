@@ -1,20 +1,24 @@
-##  Defect Matrix
-|Ability to prevent research or curation of a position|1 - Low Probability of occurring|2 - Moderately likely to happen, greater than (>50%, <90%)|3 - Highly likely/definitely will occur|
+##  Release Candidate Defect Matrix
+|Ability to prevent research or curation of a position|1 - Low Probability of occurring|2 - Moderately likely to happen, [>50%, <75%]|3 - Highly likely/definitely will occur, [>75%]|
 |:------|:------|:------|:------|
 |1 - Not really, easy workarounds exist|Not a Showstopper|Not a Showstopper|Not a Showstopper|
 |2 - Somewhat, workarounds with some complications exist|Not a Showstopper|Not a Showstopper|Not a Showstopper |
-|3 - Completely prevents research or curation from being accomplished or causes user to abort, with no user workarounds|Not a Showstopper |**Showstopper**|**Showstopper**|
+|3 - Completely prevents research or curation from being accomplished or causes user to abort, with no user workarounds|Not a Showstopper|Not a Showstopper|**Showstopper**|
 
 ## Defects Submission
 Method: via github issues
 
-Naming Convention
+Labeling convention
+* Defect
 
-Labeling conventions
+Assignees (at a minimum)
+* Vendor Tech lead (@nburgwyn)
+* 18F Tech lead (@amirbey)
+* 18F Product lead (@thewongperson)
 
 ## <a name="bug">Bug or small fix report content template</a>
 
-Before opening a new bug issue, please make sure it has not already been reported. In addition, please ask if the latest code has been deployed. It's possible that the bug you are seeing is fixed in the code, but hasn't been deployed yet.
+Before opening a new bug issue, please make sure it has not already been reported by searching the issues under the "Defect" label. In addition, please ask if the latest code has been deployed. It's possible that the bug you are seeing is fixed in the code, but hasn't been deployed yet.
 
 Once you are sure the issue is valid, please fill out the details below. Label your new issue `Bug`.
 
