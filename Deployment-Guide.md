@@ -159,6 +159,19 @@ If you are deployed via Apache, restart the HTTPD service
 
 ### UI
 
+The UI has two main deployment packages:
+
+1 - static files - this is the `index.html` and assorted css, js and image files that make up the presentation layer.  These are deployed under the normal Apache directory structure, ie, `/var/www/html`
+2 - node server - includes `server.js`, `routes.js`, `saml-config.js` and `node_modules`
+
+To start the node server
+
+```sh
+source setup_environment.sh
+node server.js
+```
+
+
 ## Application Configuration
 
 ### API
@@ -190,6 +203,7 @@ The UI application requires the configuration of a multiple environment variable
 
 * PUBLIC_URL - the root directory under which the application runs
 * STATIC_PATH - the path to static assets - css, js, images, etc
+* LOGIN_MODE - `basic` or `saml`
 * SAML configuration - necessary configuration to connect to SAML-based authentication
 * Proxies - proxy HTTP routes for external services
 
@@ -200,3 +214,7 @@ An updated, running list is available [here](https://github.com/18F/State-Talent
 ### API
 
 Ensure the API is accessible via the configured URL, and that data is returned when hitting an endpoint (such as `/api/v1/position/`)
+
+### UI
+
+In a browser, connect to the front end via `/login`.  Once the user is logged in ensure information in the profile - `/profile/dashboard` - is correct.  Perform some basic searches to ensure proper API connection.
