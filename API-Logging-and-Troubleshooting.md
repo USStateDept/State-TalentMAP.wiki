@@ -44,3 +44,7 @@ Listed here are some issues one may encounter during deployment and maintenance 
 ### Problem: Running management commands give log permission errors
 
 *Solution*: Ensure the currently active user has sufficient permissions in the log directory and files
+
+### Problem: SOAP synchronization isn't running
+
+*Solution*: Ensure there are synchronization jobs `manage.py schedule_synchronization_job --list`; if there are none, schedule them according to the [SOAP Synchronization guide](SOAP-Synchronization)
