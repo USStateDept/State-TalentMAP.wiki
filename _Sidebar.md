@@ -34,3 +34,4 @@
 * [[Deployment Guide|Deployment-Guide]]
 * [[SOAP Synchronization|SOAP-Synchronization]]
 * [[ERD for TalentMAP API|ERD-For-TalentMAP-API]]
+* [[Endpoint Docs for TalentMAP API|API-Endpoint-Documentation]]
