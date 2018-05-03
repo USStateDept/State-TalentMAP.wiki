@@ -1,4 +1,7 @@
 # Data Dictionary
+
+This file lists all models (including auto-generated models), their fields, help text, and default values.
+
 ### position
 #### Model: Position_languages
 Position_languages(id, position, qualification)
