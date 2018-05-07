@@ -162,13 +162,13 @@ If you are deployed via Apache, restart the HTTPD service
 The UI has two main deployment packages:
 
 1 - static files - this is the `index.html` and assorted css, js and image files that make up the presentation layer.  These are deployed under the normal Apache directory structure, ie, `/var/www/html`
-2 - node server - includes `server.js`, `routes.js`, `saml-config.js` and `node_modules`
+2 - node server - includes `server.js`, `routes.js`, `saml2-config.js` and `node_modules`
 
 To start the node server
 
 ```sh
 source setup_environment.sh
-node server.js
+node /path/to/src/server.js
 ```
 
 
@@ -201,6 +201,7 @@ python manage.py synchronize_data
 
 The UI application requires the configuration of a multiple environment variables.  These variables include:
 
+* NODE_ENV - should be `production`
 * PUBLIC_URL - the root directory under which the application runs
 * STATIC_PATH - the path to static assets - css, js, images, etc
 * LOGIN_MODE - `basic` or `saml`
