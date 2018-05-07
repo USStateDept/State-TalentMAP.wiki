@@ -44,8 +44,8 @@ Sprint Retros
 
 [[Sprint 16 - March 14, 2018|Sprint-16-March-15-2018]]
 
-[[Sprint 17 - March 28, 2018|Sprint-17-March-28-2018]]
+[Sprint 17 - March 28, 2018](https://github.com/18F/State-TalentMAP/wiki/Sprint-17---March-28,-2017)
 
-[[Sprint 18 - April 11, 2018|Sprint-18-April-11-2018]]
+[Sprint 18 - April 11, 2018](https://github.com/18F/State-TalentMAP/wiki/Sprint-18---April-11,-2017)
 
-[[Sprint 19 - April 25, 2018|Sprint-19-April-25-2018]]
+[Sprint 19 - April 25, 2018](https://github.com/18F/State-TalentMAP/wiki/Sprint-19---April-25,-2017)
