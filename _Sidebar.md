@@ -15,7 +15,7 @@
 * [[Content Styleguide|Content-styleguide]]
 * [[Design Styleguide|Design-Styleguide]]
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
-* [[Information Architecture]]
+* [Information Architecture](https://github.com/18F/State-TalentMAP/wiki/Information-architecture-reference)
 * User Profiles
   * [[Bidder User Group|Bidder Personas]]
   * [[Career Development Officer (CDO)|Career Development Officer Personas]]
