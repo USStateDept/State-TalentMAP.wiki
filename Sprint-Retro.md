@@ -34,6 +34,8 @@ Sprint Retros
 
 [[Kanban 1 - December 6th, 2017|Kanban-1-December-6th-2017]]
 
+[[Kanban 2 - January 3rd, 2018|Kanban-2-January-3rd-2018]]
+
 [[Sprint 12 - January 17th, 2018|Sprint-12-January-17th-2018]]
 
 [[Sprint 13 - January 31st, 2018|Sprint-13-January-31st-2018]]
