@@ -27,7 +27,7 @@
 * [[Bidder User Research|Bidder-User-Research]]
 * [[Career Development Officer User Research|Career-Development-Officer-(CDO)-User-Research]]
 * [[Assignment Officer User Research |Assignment Offcicer User Research]]
-* [Search and Filter Testing Plan](https://github.com/18F/State-TalentMAP/wiki/https://github.com/18F/State-TalentMAP/wiki/Search-and-filter-research-plan)
+* Homepage and Filter Tests
   * [Filter and Homepage Testing](https://github.com/18F/State-TalentMAP/wiki/Filter-and-homepage-testing)
   * [Filter Testing Follow-up](https://github.com/18F/State-TalentMAP/wiki/Filter-and-homepage-testing-follow-up)
 
