@@ -8,10 +8,8 @@ The Bidder User group are the individuals who are going through the extensive bi
 
 [[Bidder Personas]]
 
-[[Synthesis]]
 
 ## Iteration
 
 [[Position research functionality|Position-research]]
 
-[[Usability Testing, Bid Tracker | Paper Prototyping Bid Tracker]]
