@@ -30,7 +30,7 @@ Sprint Retros
 
 [[Sprint 10 - November 1st, 2017|Sprint-10-November-1st-2017]]
 
-[[Sprint 11 - November 15th, 2017|Sprint-11-November-15th-2017-copy]]
+[Sprint 11 - November 15th, 2017](https://github.com/18F/State-TalentMAP/wiki/Sprint-11-November-15th-2017)
 
 [[Kanban 1 - December 6th, 2017|Kanban-1-December-6th-2017]]
 
