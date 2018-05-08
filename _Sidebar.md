@@ -3,7 +3,6 @@
 * [[Sprint Review]]
 * [[Sprint Retro]]
 * [[Repo Workflow DRAFT]]
-* [[Label Glossary DRAFT]]
 
 #### Development
 * [[Development Flow|Development_Flow]]
