@@ -12,7 +12,6 @@
 #### Design
 * [[Design Principles|Design-Principles]]
 * [[Content Styleguide|Content-styleguide]]
-* [[Content Governance]]
 * [[Design Styleguide|Design-Styleguide]]
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
 * [Information Architecture](https://github.com/18F/State-TalentMAP/wiki/Information-architecture-reference)
