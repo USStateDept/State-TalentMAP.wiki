@@ -3,7 +3,6 @@
 * [[Sprint Review]]
 * [[Sprint Retro]]
 * [[Repo Workflow DRAFT]]
-* [[Label Glossary DRAFT]]
 
 #### Development
 * [[Development Flow|Development_Flow]]
@@ -15,7 +14,7 @@
 * [[Content Styleguide|Content-styleguide]]
 * [[Design Styleguide|Design-Styleguide]]
 * [[Design Sprint Workflow|Design-Sprint-Workflow]]
-* [[Information Architecture]]
+* [Information Architecture](https://github.com/18F/State-TalentMAP/wiki/Information-architecture-reference)
 * User Profiles
   * [[Bidder User Group|Bidder Personas]]
   * [[Career Development Officer (CDO)|Career Development Officer Personas]]
@@ -28,8 +27,15 @@
 * [[Bidder User Research|Bidder-User-Research]]
 * [[Career Development Officer User Research|Career-Development-Officer-(CDO)-User-Research]]
 * [[Assignment Officer User Research |Assignment Offcicer User Research]]
+* Homepage and Filter Tests
+  * [Filter and Homepage Testing](https://github.com/18F/State-TalentMAP/wiki/Filter-and-homepage-testing)
+  * [Filter Testing Follow-up](https://github.com/18F/State-TalentMAP/wiki/Filter-and-homepage-testing-follow-up)
 
 #### Technical Documentation
 * [[Permissions|Permissions]]
 * [[Deployment Guide|Deployment-Guide]]
 * [[SOAP Synchronization|SOAP-Synchronization]]
+* [[ERD for TalentMAP API|ERD-For-TalentMAP-API]]
+* [[Endpoint Docs for TalentMAP API|API-Endpoint-Documentation]]
+* [[API Logging and Troubleshooting|API-Logging-and-Troubleshooting]]
+* [[Data Dictionary|Data-Dictionary]]

@@ -1,0 +1,1 @@
+API endpoint documentation is provided on-the-fly by Rest Framework Swagger when in debug mode. If you require a static copy of the swagger documentation, a json dump as of 5/2/2018 is available [here](docs/swagger.json).

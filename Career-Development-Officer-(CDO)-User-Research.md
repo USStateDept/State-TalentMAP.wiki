@@ -8,10 +8,5 @@ This portion of the user research will involve 7-10 Career Development Officer's
 
 [[Career Development Officer Personas]]
 
-[[Synthesis]]
 
-## Iteration
 
-[[CDO Design Studio (In-Progress) | CDO Design Studio]]
-
-[[Paper Prototyping Usability Testing (In-Progress) | Paper Prototyping Usability Testing with CDO]]

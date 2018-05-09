@@ -24,7 +24,7 @@ We wanted to continue to test our search filters to ensure they meet users needs
 -	Add date to the top of the search results to show when content was last updated. (More relevant for administrators when users edit a capsule description, show MODIFIED date)
 
 # What we learned - Filters closed  
-March 28
+
 The general consensus on this task is that there are too many results shown but that users found the information on the results cards to be clear.
 > "I find the number overwhelming. I like the filters. Bureau should be first. Can I select Domestic or only overseas or both? I'd search by Skill code, Grade, Bureau, Post" 
 

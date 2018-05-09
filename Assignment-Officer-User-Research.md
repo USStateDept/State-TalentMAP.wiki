@@ -8,8 +8,6 @@ This portion of the user research will involve 7-10 Assignment Officers who work
 
 [[Assignment Officer Personas]]
 
-[[Synthesis]]
 
-## Iteration
 
 
