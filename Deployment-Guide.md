@@ -161,7 +161,13 @@ If you are deployed via Apache, restart the HTTPD service
 
 The UI has two main deployment packages:
 
-1 - static files - this is the `index.html` and assorted css, js and image files that make up the presentation layer.  These are deployed under the normal Apache directory structure, ie, `/var/www/html`
+1 - static files - this is the `index.html` and assorted css, js and image files that make up the presentation layer.  These are deployed under the normal Apache directory structure, ie, `/var/www/html` and generated via
+
+```sh
+source setup_environment.sh
+node scripts/build.js
+```
+
 2 - node server - includes `server.js`, `routes.js`, `saml2-config.js` and `node_modules`
 
 To start the node server
