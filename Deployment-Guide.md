@@ -205,6 +205,7 @@ The UI application requires the configuration of a multiple environment variable
 * PUBLIC_URL - the root directory under which the application runs
 * STATIC_PATH - the path to static assets - css, js, images, etc
 * LOGIN_MODE - `basic` or `saml`
+* PORT - port number for Express web application, important in shared environments
 * SAML configuration - necessary configuration to connect to SAML-based authentication
 * Proxies - proxy HTTP routes for external services
 
