@@ -40,5 +40,6 @@
 * [[API Logging and Troubleshooting|API-Logging-and-Troubleshooting]]
 * [[Data Dictionary|Data-Dictionary]]
 
-#### [[Operations Guide|Operations Guide]]
-* [[]]
+#### Operations Guide
+* [[Introduction|Operations Guide]]
+* [[Database]Operations_Database]
