@@ -1,0 +1,1 @@
+This is the operations guide for TalentMAP, version 1, also referred as MVP1.  This release represents a read-only research tool for bidders to review open positions, create saved searches and favorite positions.
