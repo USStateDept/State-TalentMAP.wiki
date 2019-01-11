@@ -37,9 +37,9 @@
 * [[SOAP Synchronization|SOAP-Synchronization]]
 * [[ERD for TalentMAP API|ERD-For-TalentMAP-API]]
 * [[Endpoint Docs for TalentMAP API|API-Endpoint-Documentation]]
-* [[API Logging and Troubleshooting|API-Logging-and-Troubleshooting]]
 * [[Data Dictionary|Data-Dictionary]]
 
 #### Operations Guide
 * [[Introduction|Operations Guide]]
 * [[Database|Operations_Database]]
+* [[API Logging and Troubleshooting|API-Logging-and-Troubleshooting]]
