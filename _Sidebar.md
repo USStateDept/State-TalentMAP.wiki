@@ -42,4 +42,5 @@
 #### Operations Guide
 * [[Introduction|Operations Guide]]
 * [[Database|Operations_Database]]
+* [[API|Operations_API]]
 * [[API Logging and Troubleshooting|API-Logging-and-Troubleshooting]]
