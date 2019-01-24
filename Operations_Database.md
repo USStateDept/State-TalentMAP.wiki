@@ -24,3 +24,13 @@ There are two specific files that require configuration.
 
 `service postgres-9.6 stop`
 
+## Maintenance
+
+### Changing a user's password
+
+It is a good practice to periodically rotate passwords.  This is can be completed by,
+
+`ALTER ROLE app_user WITH PASSWORD 'password';`
+
+where `app_user` is the account.  [PostgreSQL documentation](https://www.postgresql.org/docs/9.6/sql-alterrole.html)
+
