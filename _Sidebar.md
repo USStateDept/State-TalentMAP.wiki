@@ -43,4 +43,5 @@
 * [[Introduction|Operations Guide]]
 * [[Database|Operations_Database]]
 * [[API|Operations_API]]
+* [[Front End|Operations_FrontEnd]]
 * [[API Logging and Troubleshooting|API-Logging-and-Troubleshooting]]
